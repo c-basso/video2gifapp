@@ -1,8 +1,8 @@
 {
   "meta": {
     "lang": "en",
-    "title": "Make Video to GIF – Turn Any Clip into a GIF on iPhone",
-    "description": "Make a GIF from any video on iPhone: trim the moment, set FPS, crop and loop count, check the file size, then export on device. Free app, no website upload.",
+    "title": "Make Video to GIF – Video to GIF Converter for iPhone",
+    "description": "Turn any video into a GIF on iPhone: trim the moment, crop, set FPS and loop count, check the file size, then export on device. Free app, no upload.",
     "keywords": "video to gif, make gif iphone, video to gif iphone, gif from video, gif maker app, screen recording to gif, reduce gif size, gif for discord, live photo to gif",
     "canonical": "https://video2gifapp.com/",
     "og_title": "Make Video to GIF – Turn Clips into Loops on iPhone",
@@ -36,13 +36,13 @@
     "menu_label": "Menu"
   },
   "hero": {
-    "title_prefix": "Turn clips",
-    "title_highlight": "into loops.",
+    "title_prefix": "Video to GIF",
+    "title_highlight": "on iPhone.",
     "subtitle": "Make Video to GIF is an iPhone app that turns a video, screen recording or camera clip into an animated GIF. Trim it to the moment, crop it, set the frame rate and loop, see how big the file will be, then share it anywhere.",
     "cta_secondary_link": "See how it works",
     "intent_link": {
       "guide": "make-a-gif-from-a-video-on-iphone",
-      "text": "Step by step: make a GIF from a video on iPhone"
+      "text": "Guide: how to turn a video into a GIF on iPhone, step by step"
     }
   },
   "demo": {
@@ -214,10 +214,11 @@
       "faq_heading": "Questions people also ask",
       "related": "Related guides",
       "all_guides": "All guides",
-      "disclaimer": "Only convert videos you have the right to share. Make Video to GIF is an independent app and is not affiliated with Apple, GIPHY, Discord or Slack."
+      "disclaimer": "Only convert videos you have the right to share. Make Video to GIF is an independent app and is not affiliated with Apple, GIPHY, Discord or Slack.",
+      "home_link": "Video to GIF converter for iPhone →"
     },
     "default_cta": {
-      "title": "Do it in Make Video to GIF",
+      "title": "Do it in Make Video to GIF",
       "text": "Free on the App Store. Pick a clip, trim, tune, export."
     }
   },

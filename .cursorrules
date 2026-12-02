@@ -4,6 +4,14 @@
 
 - **Primary Goal**: This website (video2gifapp.com) is a landing page and how-to guide site for the iOS app Make Video to GIF, a video to GIF converter for iPhone with trim, crop, frames per second, loop count and encoder controls and on-device export (https://apps.apple.com/app/id6762465120). Facts about the app live in `app.md`. All content, design, and functionality should be optimized to promote and drive downloads of the iOS app. There is deliberately no online converter on the site: the site answers iPhone-specific questions and sends readers to the app.
 
+## Agent rules (from the owner)
+
+- **Do not run anything**: no `npm run build`, `validate`, `sitemap`, `deploy`, `index:*`, `gsc` or any other script. The owner runs builds and checks himself.
+- **Do not commit or push**: no `git commit`, `git push`, `npm run push` or `deploy`. The owner commits himself.
+- Only edit source files: page copy lives in `build/en.json` (home) and `build/guides/*.json` (guides); markup in `build/template.html`, `build/guide-template.html`, `build/partials/`. Never edit generated files (`index.html`, `guides/**/index.html`, `llms.txt`, `urls.txt`, `sitemap.xml`).
+- Read `.cursorrules` and `app.md` before changing content.
+- Do not use straight double quotes (`"`) inside `title` / `description` values: they end up in HTML attributes. Use “ ” instead.
+
 ## File Modification Rules
 
 - **DO NOT** modify `index.html` - it is a generated file. All HTML changes should be made in `build/template.html` instead.
