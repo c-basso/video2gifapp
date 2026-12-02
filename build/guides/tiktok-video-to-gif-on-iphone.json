@@ -1,0 +1,105 @@
+{
+  "priority": 15,
+  "keyword": "tiktok to gif",
+  "keywords": "tiktok to gif, tiktok video to gif, turn tiktok into gif iphone, make a gif from a tiktok, tiktok gif iphone, save tiktok as gif",
+  "title": "TikTok to GIF on iPhone: Turn a TikTok Video into a GIF",
+  "description": "Make a GIF from a TikTok on iPhone: save the video, trim the best seconds, crop away the watermark area, set FPS and export a GIF you can send anywhere.",
+  "h1": "How to turn a TikTok video into a GIF on iPhone",
+  "eyebrow": "TikTok",
+  "card_title": "TikTok video to GIF",
+  "card_summary": "Save the TikTok, keep the best seconds, crop and export a small GIF.",
+  "quick_answer": "Open the TikTok, tap Share and choose Save video; it lands in Photos. Open it in Make Video to GIF, trim to the 2–5 seconds you want, crop to the subject, set 12–15 FPS and tap Convert to GIF. If Save video is missing, the creator has turned downloads off; use your own TikToks or ask the creator for the clip.",
+  "intro": [
+    "TikTok has no “Save as GIF” button, but every TikTok you are allowed to download is an ordinary video once it is in Photos, and any video can become a GIF.",
+    "The two things to plan for are length and the frame: TikToks are long and vertical, while a good GIF is a few seconds and often cropped tighter. Both are quick to fix before export."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/3.webp",
+    "alt": "Trim screen in Make Video to GIF with trim handles on a frame strip",
+    "caption": "Keep only the seconds that matter."
+  },
+  "sections": [
+    {
+      "heading": "Step 1: save the TikTok to Photos",
+      "paragraphs": [
+        "In the TikTok app:"
+      ],
+      "list": [
+        "Open the video.",
+        "Tap Share (the arrow on the right).",
+        "Tap Save video and wait for the download to finish.",
+        "Find it in Photos, usually at the end of Recents."
+      ],
+      "ordered": true,
+      "note": "Save video is missing or greyed out when the creator does not allow downloads or the account is private. Respect that setting: use your own TikToks, or ask the creator for the file."
+    },
+    {
+      "heading": "Your own TikToks",
+      "paragraphs": [
+        "For a video you posted, open it from your profile and use Share → Save video in the same way. If you still have the original clip in Photos, start from that instead: it has no watermark and often a higher quality."
+      ]
+    },
+    {
+      "heading": "The watermark",
+      "paragraphs": [
+        "Videos saved from TikTok carry a moving TikTok logo with the creator's username. It credits the creator, so keep it when you share someone else's clip. In your own videos you can crop it out, or simply start from the original recording."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: TikTok video to GIF",
+    "intro": "After the video is in Photos.",
+    "total_time": "PT2M",
+    "items": [
+      {
+        "name": "Open the video",
+        "text": "Pick the saved TikTok in Make Video to GIF."
+      },
+      {
+        "name": "Trim",
+        "text": "Drag the handles to the 2–5 seconds you want; shorter means a smaller file."
+      },
+      {
+        "name": "Crop",
+        "text": "Pick a square or 4:5 preset to fit chats, or crop to the subject."
+      },
+      {
+        "name": "Set FPS and loop",
+        "text": "12–15 FPS and an infinite loop suit reactions; check the estimated file size."
+      },
+      {
+        "name": "Convert and share",
+        "text": "Tap Convert to GIF, then share it to Messages, WhatsApp, Discord or Save to Photos."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "A full-length TikTok as a GIF is huge: cut it to one moment.",
+      "Vertical 9:16 GIFs take up a lot of room in a chat; a square crop reads better.",
+      "TikTok sound does not carry over: GIFs have no audio, so pick a moment that works silently."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Why can't I save a TikTok video?",
+      "answer": "When Save video is missing or greyed out, the creator has turned off downloads for that post or the account is private. Use your own videos or ask the creator for the clip."
+    },
+    {
+      "question": "Can I make a GIF from a TikTok without the watermark?",
+      "answer": "Start from the original video if it is yours. Videos saved from other people's posts include the TikTok watermark, which credits the creator."
+    },
+    {
+      "question": "Will the GIF have sound?",
+      "answer": "No. The GIF format has no audio track, so the GIF plays silently."
+    }
+  ],
+  "related": [
+    "make-a-gif-from-a-video-on-iphone",
+    "crop-a-gif-on-iphone",
+    "reduce-gif-file-size-on-iphone"
+  ],
+  "published": "2026-12-02",
+  "updated": "2026-12-02"
+}

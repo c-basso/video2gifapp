@@ -1,0 +1,106 @@
+{
+  "priority": 16,
+  "keyword": "youtube to gif",
+  "keywords": "youtube to gif, youtube video to gif iphone, make a gif from a youtube video, youtube gif maker, youtube clip to gif iphone",
+  "title": "YouTube to GIF on iPhone: Make a GIF from a YouTube Video",
+  "description": "Make a GIF from a YouTube video on iPhone: record the moment with Screen Recording, trim and crop it, set FPS and export a small GIF. Mind what you share.",
+  "h1": "How to make a GIF from a YouTube video on iPhone",
+  "eyebrow": "YouTube",
+  "card_title": "YouTube video to GIF",
+  "card_summary": "Record the moment, crop away the player, export a GIF.",
+  "quick_answer": "Play the video in full screen, start Screen Recording from Control Center, stop it right after the moment and open the recording in Make Video to GIF. Trim to a few seconds, crop away the player controls and black bars, set 12–15 FPS and tap Convert to GIF. Only share GIFs of videos you made or have permission to use.",
+  "intro": [
+    "The YouTube app has no way to export a clip as a file. Videos downloaded with YouTube Premium stay inside the YouTube app, and the Clip button shares a link, not a video.",
+    "The practical route on iPhone is a screen recording of the moment, turned into a GIF. Before you start: GIFs of other people's videos are still their content. Use your own videos, or clips you have the right to share."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/2.webp",
+    "alt": "Make Video to GIF with a video preview, GIF settings and a Convert to GIF button",
+    "caption": "Open the recording and set it up as a GIF."
+  },
+  "sections": [
+    {
+      "heading": "Step 1: record the moment",
+      "paragraphs": [
+        "If Screen Recording is not in Control Center yet, add it in Control Center's edit mode. Then:"
+      ],
+      "list": [
+        "Open the video in YouTube and rotate to full screen.",
+        "Scrub to a few seconds before the moment and pause.",
+        "Open Control Center, tap Screen Recording and wait for the countdown.",
+        "Play the moment, then stop the recording from the red indicator at the top.",
+        "The recording is saved to Photos."
+      ],
+      "ordered": true,
+      "note": "Turn on Do Not Disturb first so a notification banner does not end up in the GIF."
+    },
+    {
+      "heading": "Your own YouTube videos",
+      "paragraphs": [
+        "If the video is yours, start from the original file in Photos or on your computer instead of a recording: it is sharper and has no player interface to crop."
+      ]
+    },
+    {
+      "heading": "Why crop the recording",
+      "paragraphs": [
+        "A screen recording captures the whole screen: the status bar, black bars around the video and sometimes the player controls. Cropping to the video area removes them and makes the GIF smaller at the same time."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: recording to GIF",
+    "intro": "Once the screen recording is in Photos.",
+    "total_time": "PT2M",
+    "items": [
+      {
+        "name": "Open the recording",
+        "text": "Pick it in Make Video to GIF."
+      },
+      {
+        "name": "Trim",
+        "text": "Cut off the start and end where Control Center was visible; keep a few seconds."
+      },
+      {
+        "name": "Crop",
+        "text": "Crop to the video area to drop black bars, the status bar and controls."
+      },
+      {
+        "name": "Set FPS",
+        "text": "12–15 FPS suits most clips; check the estimated file size."
+      },
+      {
+        "name": "Convert and share",
+        "text": "Tap Convert to GIF and share it or save it to Photos."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "Record a second before and after the moment; you will trim it precisely later.",
+      "Set YouTube to a high quality before recording, so the GIF is not blurry.",
+      "Subtitles burned into the frame stay in the GIF; turn captions off if you don't want them."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Can I download a YouTube video to make a GIF?",
+      "answer": "Not as a file from the YouTube app: Premium downloads only play inside YouTube. A screen recording of the moment, or the original file for your own videos, works instead."
+    },
+    {
+      "question": "Is it legal to make a GIF from a YouTube video?",
+      "answer": "The video belongs to its creator. Making GIFs of your own videos, or of clips you have permission to use, is safe; sharing GIFs of other people's content may need their permission. This is not legal advice."
+    },
+    {
+      "question": "Why is my screen recording black?",
+      "answer": "Some apps block recording of protected content. YouTube videos normally record fine; if the picture is black, the content is protected and cannot be captured this way."
+    }
+  ],
+  "related": [
+    "screen-recording-to-gif-on-iphone",
+    "crop-a-gif-on-iphone",
+    "reduce-gif-file-size-on-iphone"
+  ],
+  "published": "2026-12-02",
+  "updated": "2026-12-02"
+}

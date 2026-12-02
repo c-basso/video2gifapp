@@ -120,13 +120,42 @@ free built-in route honestly, and recommends the app only where its controls sol
 | 12 | video-to-gif-shortcut-not-working | video to gif shortcut not working | make gif shortcut, shortcut alternative |
 | 13 | gif-size-limits-by-platform | gif size limit | discord / github / whatsapp / email limits (link magnet) |
 | 14 | crop-a-gif-on-iphone | crop gif iphone | square gif, gif aspect ratio |
+| 15 | tiktok-video-to-gif-on-iphone | tiktok to gif | tiktok video to gif, make a gif from a tiktok (added 2026-12-02) |
+| 16 | youtube-to-gif-on-iphone | youtube to gif | youtube video to gif iphone, screen recording route (added 2026-12-02) |
+| 17 | send-a-gif-on-telegram-from-iphone | gif telegram | send gif telegram iphone, telegram gif as file (added 2026-12-02) |
 
 Facts with dates (re-check every few months): Discord free upload 20 MB since 2026-08-13
 (Nitro Basic 50 MB, Nitro 500 MB); Discord custom emoji 256 KB; GitHub 10 MB for images/GIFs;
 WhatsApp video-to-GIF switch for clips of 6 s or less; most email providers ~25 MB.
 
-Next candidates: GIF for Slack, GIF for Telegram, GIF vs MP4, GIF in email signature,
-GIF from a TikTok you made, localized versions of guides 1–4.
+Next candidates: see the 2026-12-02 round below; localized versions of guides 1–4.
+
+### Keyword research round 2 (en, 2026-12-02)
+
+Source: Google Trends, worldwide, past 12 months, compared in groups of five against
+"make gif iphone" = 1 (relative interest only). Related queries (Top) were read for the seeds
+"make a gif", "gif iphone", "gif maker", "send gif", "gif wallpaper", "tiktok to gif".
+
+| Keyword | × "make gif iphone" | App fit | Status |
+|---|---|---|---|
+| gif to video | ~26 | none (reverse direction) | skip unless reach matters more than installs |
+| youtube to gif | ~10 | good (screen recording → app) | guide 16 |
+| tiktok to gif | ~4.3 | good | guide 15 |
+| gif telegram | ~2.2 | good | guide 17 |
+| photos to gif | ~1.4 | weak (app imports video only) | candidate: honest guide via Make GIF shortcut / Live Photo |
+| gif to live photo | ~0.7, slightly rising | none | skip |
+| gif slack | ~0.6 | good (UI demos) | next candidate |
+| gif instagram story | ~0.6 | weak (Instagram only takes GIPHY stickers) | maybe |
+| gif wallpaper iphone | ~0.55 | none | skip |
+| add text to gif | ~0.5 | none (no text tool in the app) | skip |
+| gif keyboard iphone / send gif iphone | ~0.4 each | medium | next candidate: "How to send a GIF on iPhone" (iMessage, WhatsApp, Instagram); "how to send gif" leads the "send gif" seed |
+| gif email signature | ~0.2 | medium | low priority |
+| gif vs mp4 | ~0.2 | medium | low priority |
+| instagram reel to gif | ~0.1 | good | too small |
+
+Related queries worth covering inside existing guides: "make a gif free" and "make a gif on
+iphone" (main guide), "tiktok sticker to gif" (TikTok guide FAQ), "discord gif maker" (Discord
+guide), "best gif maker" (comparison guide).
 
 ### ASO suggestions (App Store side)
 

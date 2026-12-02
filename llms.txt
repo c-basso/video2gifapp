@@ -46,6 +46,9 @@
 - [Video to GIF shortcut not working: fixes and alternatives](https://video2gifapp.com/guides/video-to-gif-shortcut-not-working/): “The input was not a video that can be edited” or no GIF at all? Fix the Video to GIF shortcut: photo access, iCloud download, clip length, large data.
 - [GIF size limits for Discord, GitHub, WhatsApp and email](https://video2gifapp.com/guides/gif-size-limits-by-platform/): Maximum GIF sizes and lengths for Discord (20 MB free), GitHub (10 MB), WhatsApp (6 s video to GIF), Discord emoji and email, plus how to fit a GIF under each.
 - [How to crop a GIF on iPhone](https://video2gifapp.com/guides/crop-a-gif-on-iphone/): Crop a video into a square, portrait or wide GIF on iPhone. Pick the right shape for chats, Discord, Slack and READMEs, and get a smaller file as a bonus.
+- [How to turn a TikTok video into a GIF on iPhone](https://video2gifapp.com/guides/tiktok-video-to-gif-on-iphone/): Make a GIF from a TikTok on iPhone: save the video, trim the best seconds, crop away the watermark area, set FPS and export a GIF you can send anywhere.
+- [How to make a GIF from a YouTube video on iPhone](https://video2gifapp.com/guides/youtube-to-gif-on-iphone/): Make a GIF from a YouTube video on iPhone: record the moment with Screen Recording, trim and crop it, set FPS and export a small GIF. Mind what you share.
+- [How to send a GIF on Telegram from iPhone](https://video2gifapp.com/guides/send-a-gif-on-telegram-from-iphone/): Send your own GIF on Telegram from iPhone so it loops in the chat: why Telegram turns GIFs into silent MP4s, how to send it from Photos and save it to GIFs.
 
 ## Language pages
 - [en](https://video2gifapp.com/)

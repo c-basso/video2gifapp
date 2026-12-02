@@ -1,0 +1,105 @@
+{
+  "priority": 17,
+  "keyword": "gif telegram",
+  "keywords": "gif telegram, send gif telegram iphone, telegram gif, make gif for telegram, telegram gif not working, save gif telegram",
+  "title": "How to Send a GIF on Telegram from iPhone (and Make One)",
+  "description": "Send your own GIF on Telegram from iPhone so it loops in the chat: why Telegram turns GIFs into silent MP4s, how to send it from Photos and save it to GIFs.",
+  "h1": "How to send a GIF on Telegram from iPhone",
+  "eyebrow": "Telegram",
+  "card_title": "Send a GIF on Telegram",
+  "card_summary": "Make a GIF, send it so it loops, keep it in your GIF panel.",
+  "quick_answer": "Make the GIF in Make Video to GIF and save it to Photos. In a Telegram chat tap the paperclip, pick the GIF from the gallery and send it: Telegram converts it to a silent looping video that autoplays like a GIF and adds it to your saved GIFs. Don't send it with the File option, or it arrives as a plain file that iPhone does not play inline.",
+  "intro": [
+    "On Telegram a “GIF” is not really a GIF file. Telegram converts every GIF you send into a short silent MP4 that loops, which loads faster and takes less space.",
+    "That is good news for size, but it changes how you should send your own GIFs from iPhone."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/2.webp",
+    "alt": "Make Video to GIF with a video preview, GIF settings and a Convert to GIF button",
+    "caption": "Make the GIF first, then send it from Photos."
+  },
+  "sections": [
+    {
+      "heading": "Send a GIF from Photos",
+      "paragraphs": [
+        "In the Telegram app:"
+      ],
+      "list": [
+        "Open the chat and tap the paperclip.",
+        "Pick the GIF in the gallery (the Animated album in Photos holds your GIFs).",
+        "Tap Send.",
+        "Long-press the sent GIF and choose Save to add it to your GIF panel for one-tap reuse."
+      ],
+      "ordered": true,
+      "note": "Sending a GIF with the File option delivers it as a document. Telegram for iPhone shows such files as attachments rather than playing them in the chat."
+    },
+    {
+      "heading": "What Telegram does to your GIF",
+      "paragraphs": [
+        "Telegram's servers re-encode uploaded GIFs as MPEG-4 video without sound. The result usually looks the same, but very fine palette detail can soften, and the conversion does not keep a loop count: Telegram GIFs loop continuously."
+      ]
+    },
+    {
+      "heading": "Why make the GIF yourself",
+      "paragraphs": [
+        "Telegram's GIF search covers stock reactions. For a moment from your own video, make the GIF first so you choose exactly which seconds play, crop it to the subject and keep a copy you can post in other apps too."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: your video to a Telegram GIF",
+    "intro": "From a clip in Photos to a looping GIF in the chat.",
+    "total_time": "PT2M",
+    "items": [
+      {
+        "name": "Open the video",
+        "text": "Pick the clip in Make Video to GIF."
+      },
+      {
+        "name": "Trim and crop",
+        "text": "Keep the best few seconds and crop to the subject."
+      },
+      {
+        "name": "Set FPS",
+        "text": "12–15 FPS is smooth enough for chats."
+      },
+      {
+        "name": "Convert to GIF",
+        "text": "Tap Convert to GIF and Save to Photos from the share sheet."
+      },
+      {
+        "name": "Send in Telegram",
+        "text": "Paperclip → pick the GIF → Send. Long-press it and tap Save to keep it in your GIFs."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "Keep it short: a 3-second loop works better in a chat than a 15-second one.",
+      "Telegram GIFs are silent, so pick a moment that reads without sound.",
+      "Saved GIFs sync across your Telegram devices."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Why does my GIF show as a file on Telegram?",
+      "answer": "It was sent with the File option. Send it from the gallery instead, and Telegram converts it into an autoplaying GIF."
+    },
+    {
+      "question": "Why does Telegram say my GIF is a video?",
+      "answer": "Telegram stores GIFs as short silent MP4 videos that loop. It still plays and behaves like a GIF in the chat."
+    },
+    {
+      "question": "How do I save a GIF on Telegram?",
+      "answer": "Long-press the GIF in the chat and tap Save. It appears in the GIFs tab of the sticker panel."
+    }
+  ],
+  "related": [
+    "make-a-gif-from-a-video-on-iphone",
+    "send-a-video-as-a-gif-on-whatsapp",
+    "gif-size-limits-by-platform"
+  ],
+  "published": "2026-12-02",
+  "updated": "2026-12-02"
+}
