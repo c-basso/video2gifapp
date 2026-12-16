@@ -208,8 +208,9 @@
       "home": "Home",
       "guides": "Guides",
       "breadcrumb_aria": "Breadcrumb",
+      "by": "By",
       "updated": "Updated",
-      "reading_time": "4 min read",
+      "reading_time": "{n} min read",
       "quick_answer": "Quick answer",
       "faq_heading": "Questions people also ask",
       "related": "Related guides",
@@ -294,7 +295,7 @@
       {
         "question": "Can the GIF loop forever or play only once?",
         "answer": "Both. Loop count is a GIF setting: choose an infinite loop for reactions, or a fixed number of plays for a demo.",
-        "guide": "make-a-gif-loop-on-iphone"
+        "guide": "make-a-gif-from-a-video-on-iphone#loop"
       },
       {
         "question": "Why does my GIF look grainy or blocky?",
@@ -303,7 +304,7 @@
       {
         "question": "What is the GIF size limit on Discord?",
         "answer": "20 MB per file on a free account (since August 2026), 50 MB with Nitro Basic and 500 MB with Nitro. Trim, crop and lower the frame rate to fit.",
-        "guide": "make-a-gif-for-discord-on-iphone"
+        "guide": "gif-size-limits-by-platform#discord"
       },
       {
         "question": "Why are GIFs not moving on my iPhone?",

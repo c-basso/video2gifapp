@@ -1,7 +1,7 @@
 {
   "priority": 1,
   "keyword": "make gif iphone",
-  "keywords": "make gif iphone, video to gif iphone, how to make a gif on iphone, turn video into gif iphone, convert video to gif iphone, gif from video iphone, how to make a gif from a video on iphone, how to create animated gif on iphone, how to turn a video into a gif on iphone",
+  "keywords": "make gif iphone, video to gif iphone, how to make a gif on iphone, turn video into gif iphone, convert video to gif iphone, gif from video iphone, how to make a gif from a video on iphone, how to create animated gif on iphone, how to turn a video into a gif on iphone, crop gif iphone, square gif iphone, gif aspect ratio, make gif loop forever, loop gif iphone, gif play once",
   "title": "How to Make a GIF from a Video on iPhone: 2 Easy Ways",
   "description": "Turn any iPhone video into a GIF: the free Video to GIF shortcut for a quick loop, or an app to trim, crop, set FPS and loop and see the size before export.",
   "h1": "How to make a GIF from a video on iPhone",
@@ -70,6 +70,71 @@
       }
     },
     {
+      "id": "crop",
+      "heading": "Crop: pick the shape before you convert",
+      "paragraphs": [
+        "Phone videos are tall; chat bubbles, Discord embeds and READMEs are not. Crop the video before it becomes a GIF: in GIF settings choose an aspect preset, then position the frame over the subject. Cropping a GIF that already exists re-encodes it and loses quality, so start from the original video whenever you have it.",
+        "Crop instead of resizing when the GIF shows text or an interface: cropping removes the edges, while resizing shrinks everything, including text and faces. A crop is also the second-biggest file size saving after trimming: a square crop of a widescreen clip removes almost half of each frame."
+      ],
+      "table": {
+        "head": [
+          "Shape",
+          "Good for"
+        ],
+        "rows": [
+          [
+            "Square (1:1)",
+            "Reactions, chat bubbles, Discord, profile-style GIFs"
+          ],
+          [
+            "Portrait",
+            "Full-height phone UI, stories, a person standing"
+          ],
+          [
+            "Wide",
+            "Desktop docs, READMEs, landscape game or sports clips"
+          ]
+        ]
+      },
+      "note": "Leave a little space around a face, crop the status bar and home indicator out of screen recordings, and use a wider crop when the subject moves across the frame rather than cutting it off mid-loop."
+    },
+    {
+      "id": "loop",
+      "heading": "Loop forever, once, or a few times",
+      "paragraphs": [
+        "Whether a GIF loops is decided by a setting stored inside the file, the loop count, not by the app showing it. Set it in GIF settings before you convert. A GIF that stops after one play was exported without a loop setting; make it again from the video with an infinite loop."
+      ],
+      "table": {
+        "head": [
+          "Loop setting",
+          "Use for"
+        ],
+        "rows": [
+          [
+            "Infinite",
+            "Reactions, memes, README demos, anything people glance at"
+          ],
+          [
+            "Play once",
+            "A reveal or an ending that should stay on the last frame"
+          ],
+          [
+            "2–3 times",
+            "Step-by-step demos in docs or emails, so motion stops after a moment"
+          ]
+        ]
+      },
+      "note": "Viewers have historically disagreed on whether a loop count of 1 means one play or one extra play; test where the GIF will be shown."
+    },
+    {
+      "id": "seamless-loop",
+      "heading": "Make the loop seamless",
+      "paragraphs": [
+        "A loop looks seamless when the last frame flows into the first. Trim to a stretch that starts and ends in a similar position: a head nod, a wave, a spinning object, a repeating UI animation. Avoid cutting in the middle of a camera move.",
+        "Some platforms (Telegram, X and others) convert GIFs to short videos and loop them regardless of the loop count, so a play-once GIF may loop there anyway."
+      ]
+    },
+    {
       "heading": "Which method should you use?",
       "paragraphs": [
         "Use the shortcut for a one-off loop you will send in Messages, where size rarely matters. Use an app when the GIF is going to Discord, Slack, a forum, a README or an email, where size limits and readability count, or when you make GIFs often enough that re-editing a shortcut gets old.",
@@ -110,7 +175,8 @@
       "Keep it short: 2–5 seconds is the sweet spot for a reaction or a UI demo.",
       "Crop before lowering the frame rate; cutting pixels saves size without making motion choppy.",
       "Talking-head clips rarely need more than 10 FPS. Sports and game clips look better at 20 FPS or more.",
-      "Stable lighting in the source video gives fewer color bands in the GIF."
+      "Stable lighting in the source video gives fewer color bands in the GIF.",
+      "Infinite loops are the safe default for chat apps; for a demo GIF in an email, two or three plays keep it from distracting the reader."
     ]
   },
   "faq": [
@@ -129,13 +195,30 @@
     {
       "question": "How long can a GIF be?",
       "answer": "There is no hard limit, but size grows quickly with length, resolution and frame rate. Most chat apps and forums work best with GIFs of a few seconds and a few megabytes."
+    },
+    {
+      "question": "Can I crop a GIF without the original video?",
+      "answer": "Yes, but re-encoding a GIF loses quality. Use the original video when you can."
+    },
+    {
+      "question": "Does cropping make a GIF smaller?",
+      "answer": "Yes. Fewer pixels per frame means a smaller file; a square crop of a widescreen clip removes almost half of each frame."
+    },
+    {
+      "question": "Why does my GIF only play once?",
+      "answer": "It was exported without a loop count, which most viewers treat as play once. Export it again with an infinite loop."
+    },
+    {
+      "question": "Can I stop a GIF from looping?",
+      "answer": "Yes. Set the loop to play once before exporting. Some apps that convert GIFs to video may still loop it."
     }
   ],
   "related": [
     "reduce-gif-file-size-on-iphone",
     "best-gif-maker-apps-for-iphone",
-    "video-to-gif-shortcut-not-working"
+    "video-to-gif-shortcut-not-working",
+    "tiktok-video-to-gif-on-iphone"
   ],
   "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "updated": "2026-12-16"
 }

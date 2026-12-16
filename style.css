@@ -91,6 +91,7 @@
   --check: #efebf5;
   --line: #ddd6e8;
   --pink: #f0186f;
+  --pink-fill: #e21366; /* pink behind white text: 4.65:1, --pink itself is only 4.15:1 */
   --pink-ink: #c30d55;
   --green: #2fb344;
   --green-ink: #1d7a2c;
@@ -206,7 +207,7 @@ p {
   gap: 10px;
   padding: 15px 26px;
   border: 0;
-  background: var(--pink);
+  background: var(--pink-fill);
   color: #fff;
   font-family: var(--font-text);
   font-size: 18px;
@@ -244,7 +245,7 @@ p {
 }
 
 .pill-link:hover {
-  background: var(--pink);
+  background: var(--pink-fill);
   color: #fff;
 }
 
@@ -320,7 +321,7 @@ p {
 }
 
 .header-cta:hover {
-  background: var(--pink);
+  background: var(--pink-fill);
   color: #fff;
 }
 
@@ -525,7 +526,7 @@ p {
 }
 
 .fps-option[aria-checked="true"] {
-  background: var(--pink);
+  background: var(--pink-fill);
 }
 
 .fps-option:focus-visible {
@@ -809,7 +810,7 @@ html:not(.js) .player figcaption {
   place-items: center;
   width: 30px;
   height: 30px;
-  background: var(--pink);
+  background: var(--pink-fill);
   color: #fff;
   font-size: 16px;
   font-weight: 700;
@@ -957,7 +958,7 @@ html:not(.js) .player figcaption {
 }
 
 .scoreboard thead .col-app {
-  background: var(--pink);
+  background: var(--pink-fill);
   color: #fff;
 }
 
@@ -1074,7 +1075,7 @@ html:not(.js) .player figcaption {
 
 .faq-item.is-open .faq-toggle::after {
   content: "–";
-  background: var(--pink);
+  background: var(--pink-fill);
   color: #fff;
 }
 
@@ -1619,7 +1620,7 @@ main:has(> .final-cta:last-child) + .site-footer {
 }
 
 .footer-store:hover {
-  background: var(--pink);
+  background: var(--pink-fill);
   color: #fff;
 }
 

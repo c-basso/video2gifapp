@@ -40,6 +40,7 @@
 ## Design rules
 
 - Palette (indexed, six colors): plum #2a1b47, pink #f0186f, teal #3fd0c4, green #2fb344, sun #ffc83d, checker #efebf5 on white.
+- White text never sits on `--pink` (#f0186f, 4.15:1): use `--pink-fill` (#e21366, 4.65:1) for buttons and badges with text, `--pink-ink` (#c30d55) for pink text on white. Plain `--pink` is for borders, markers and other decoration.
 - Pixelify Sans only for h1/h2 and short display labels; numbers and body text in Onest (Pixelify's 8, B and G are too easy to confuse).
 - Stepped "pixel" corners (`--notch`, `--notch-2`) instead of border-radius; no drop shadows.
 - The hero GIF player is the one loud element; keep other sections quiet.

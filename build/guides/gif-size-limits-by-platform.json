@@ -1,7 +1,7 @@
 {
-  "priority": 13,
+  "priority": 3,
   "keyword": "gif size limit",
-  "keywords": "gif size limit, discord gif size limit, github gif size limit, whatsapp gif length, max gif size, gif file size limit email, how long can a gif be on discord, discord gif length",
+  "keywords": "gif size limit, discord gif size limit, github gif size limit, whatsapp gif length, max gif size, gif file size limit email, how long can a gif be on discord, discord gif length, gif for discord, discord gif too big, make discord gif iphone, upload gif to discord iphone",
   "title": "GIF Size Limits: Discord, GitHub, WhatsApp and Email",
   "description": "Maximum GIF sizes and lengths for Discord (20 MB free), GitHub (10 MB), WhatsApp (6 s video to GIF), Discord emoji and email, plus how to fit a GIF under each.",
   "h1": "GIF size limits for Discord, GitHub, WhatsApp and email",
@@ -64,6 +64,15 @@
         ]
       },
       "note": "Platforms that convert GIFs to video (Telegram and others) may accept larger files but change how they play. Check the platform's help pages if you are close to a limit."
+    },
+    {
+      "id": "discord",
+      "heading": "Making a GIF for Discord on iPhone",
+      "paragraphs": [
+        "Discord shows GIFs in a chat column a few hundred pixels wide, so full 1080p frames are wasted. A crop around the action and 12–15 FPS keep reactions readable and small. Game clips with fast motion look better at 20 FPS or more; trim them shorter to pay for it.",
+        "After export, tap Share in Make Video to GIF and choose Discord, or save the GIF to Photos and attach it in Discord with the + button next to the message field. Either way Discord receives the GIF file and plays it inline.",
+        "Custom server emoji have a much smaller limit (256 KB), so make emoji GIFs tiny: a small square, a second or two. Set an infinite loop for chat: Discord loops GIFs anyway, and a loop that returns to its first frame looks seamless."
+      ]
     },
     {
       "heading": "How to fit under a limit",
@@ -129,13 +138,21 @@
     {
       "question": "How long can a GIF be on WhatsApp?",
       "answer": "The built-in video-to-GIF switch works on clips of 6 seconds or less."
+    },
+    {
+      "question": "Why does Discord say my GIF is too large?",
+      "answer": "The file is over your account's upload limit. Trim it shorter, crop it, or lower the frame rate and export again."
+    },
+    {
+      "question": "Can I use a GIF as my Discord avatar?",
+      "answer": "Animated avatars and banners are a Nitro feature. On a free account a GIF avatar shows as a still image."
     }
   ],
   "related": [
     "reduce-gif-file-size-on-iphone",
-    "make-a-gif-for-discord-on-iphone",
+    "make-a-gif-from-a-video-on-iphone",
     "screen-recording-to-gif-on-iphone"
   ],
   "published": "2026-10-21",
-  "updated": "2026-12-02"
+  "updated": "2026-12-16"
 }

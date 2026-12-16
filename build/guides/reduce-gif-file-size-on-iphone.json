@@ -1,7 +1,7 @@
 {
   "priority": 2,
   "keyword": "reduce gif size iphone",
-  "keywords": "reduce gif size, make gif smaller, compress gif iphone, gif file too large, shrink gif size, smaller gif file iphone",
+  "keywords": "reduce gif size, make gif smaller, compress gif iphone, gif file too large, shrink gif size, smaller gif file iphone, best fps for gif, gif frame rate, gif fps, how many fps gif",
   "title": "How to Reduce GIF File Size on iPhone (Without Ruining It)",
   "description": "Make a GIF smaller on iPhone: trim seconds, crop, lower the frame rate and pick the right encoder. Which setting saves the most, with real numbers to aim for.",
   "h1": "How to make a GIF smaller on iPhone",
@@ -63,6 +63,51 @@
       "note": "Savings are approximate; noisy footage compresses worse than these figures, clean screen recordings better."
     },
     {
+      "id": "frame-rate",
+      "heading": "Which frame rate to use",
+      "paragraphs": [
+        "Every frame of a GIF is stored in full, so 24 FPS costs about twice as much as 12 FPS for the same seconds. Most GIFs look fine at half the frame rate of the original video, and a 60 FPS source does not mean the GIF needs more than 15 FPS. Start here and adjust by eye:"
+      ],
+      "table": {
+        "head": [
+          "Content",
+          "FPS",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Reaction, meme, talking head",
+            "10–15",
+            "Faces and gestures read fine; small files"
+          ],
+          [
+            "Screen recording, UI demo",
+            "8–12",
+            "Interfaces move in steps; drop frames freely"
+          ],
+          [
+            "Pets, people moving, dance",
+            "15–20",
+            "Smoother limbs; trim shorter to pay for it"
+          ],
+          [
+            "Sports, games, fast camera moves",
+            "20–25",
+            "Below this, fast motion stutters"
+          ]
+        ]
+      },
+      "note": "Slow-motion clips already stretch motion, so they look smooth at low GIF frame rates."
+    },
+    {
+      "id": "gif-frame-timing",
+      "heading": "Why GIF frame rates are odd numbers",
+      "paragraphs": [
+        "A GIF does not store FPS. Each frame stores a delay in hundredths of a second, so only whole numbers of centiseconds are possible: 10 cs is 10 FPS, 8 cs is 12.5 FPS, 6 cs is about 16.7 FPS, 5 cs is 20 FPS, 4 cs is 25 FPS and 2 cs is 50 FPS. A \"24 FPS\" GIF is really 25 FPS, or alternates delays to average out.",
+        "Browsers also treat very short delays (0 or 1 hundredth of a second) as about a tenth of a second, so a GIF exported at \"60 FPS\" can actually play slower than one at 25 FPS."
+      ]
+    },
+    {
       "heading": "Size targets for common places",
       "paragraphs": [
         "Aim for the limit of the place the GIF is going, not for the smallest possible file. Discord's free upload limit is 20 MB, GitHub accepts images and GIFs up to 10 MB, and most email providers cap attachments around 25 MB. For chats on mobile data, a GIF under 3–5 MB loads before anyone loses interest."
@@ -101,7 +146,8 @@
     "items": [
       "Change one setting at a time and watch the estimate, so you know which trade-off you are making.",
       "If the GIF must be tiny (an emoji, a signature), crop to a small square and keep it under 2 seconds.",
-      "A loop that ends where it started looks longer than it is, so you can trim more aggressively."
+      "A loop that ends where it started looks longer than it is, so you can trim more aggressively.",
+      "If a GIF plays faster or slower than expected, its frame delays were rounded; use 10, 12.5, 20 or 25 FPS."
     ]
   },
   "faq": [
@@ -116,13 +162,25 @@
     {
       "question": "Why is my 3-second GIF still huge?",
       "answer": "Probably full resolution and a high frame rate on busy footage. Crop the frame and drop to 10–12 FPS before anything else."
+    },
+    {
+      "question": "Is 30 FPS good for a GIF?",
+      "answer": "It works, but GIF can store 33.3 FPS, not exactly 30, and the file is about three times bigger than at 10 FPS. Use it only for fast motion."
+    },
+    {
+      "question": "What is the maximum frame rate of a GIF?",
+      "answer": "50 FPS (a 2-hundredths-of-a-second delay). Shorter delays are usually slowed down by browsers."
+    },
+    {
+      "question": "Why does my GIF play slower than the video?",
+      "answer": "Frame delays were rounded to hundredths of a second, or a delay below 2 cs was clamped by the viewer. Use 10, 12.5, 20 or 25 FPS."
     }
   ],
   "related": [
-    "make-a-gif-for-discord-on-iphone",
-    "best-fps-for-a-gif",
-    "gif-size-limits-by-platform"
+    "gif-size-limits-by-platform",
+    "make-a-gif-from-a-video-on-iphone",
+    "screen-recording-to-gif-on-iphone"
   ],
   "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "updated": "2026-12-16"
 }

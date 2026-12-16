@@ -11,6 +11,8 @@ module.exports = {
         siteName: 'Make Video to GIF',
         screenshotFallback: 'img/screenshots/1.webp',
         noFallbackPaths: ['geo.compare_col_b'],
+        // Byline on guide pages and Article.author (Person) in their JSON-LD
+        author: { name: 'Vladimir Ivakhnenko', url: 'https://apps.apple.com/us/developer/vladimir-ivakhnenko/id1239180595' },
         // llms.txt (short index) + llms-full.txt (guide texts, Q&A); facts come from `llms` in build/en.json
         llmsFull: true
     },
