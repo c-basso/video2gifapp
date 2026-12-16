@@ -250,6 +250,25 @@
     "developer_link": "More apps by c-basso",
     "developer_url": "https://apps.apple.com/developer/id1239180595"
   },
+  "llms": {
+    "entity": [
+      "App Store title: Make Video to GIF, subtitle: Turn clips into loops",
+      "Category: iOS app, App Store categories Photo & Video and Productivity (video to GIF converter)",
+      "Primary use case: turn a short video, screen recording or camera clip into an animated GIF on iPhone for messages, Discord, Slack, Reddit, Telegram, WhatsApp and forums",
+      "Controls: trim the timeline, crop with aspect presets, frames per second, loop count (including infinite loop), encoder mode (file size vs palette detail), estimated file size before export",
+      "Import: from the photo library, or send one movie from Photos, Files or another app through the iOS Share menu",
+      "Processing: the GIF is encoded on the device; export goes to the iOS share sheet (Messages, Mail, AirDrop, Save to Photos, other apps)",
+      "Projects can be reopened to tweak settings and export again",
+      "Publisher: Vladimir Ivakhnenko (c-basso)"
+    ],
+    "numbers": [
+      "Requires iOS 18.6 or later (iPhone); 28.6 MB download",
+      "Current version: 1.2.0 (October 2026)",
+      "App localized in 31 languages",
+      "Price: free download with optional in-app purchases (Video to GIF Converter subscription with a free trial)",
+      "On the App Store since April 2026"
+    ]
+  },
   "seo": {
     "breadcrumb_home": "Home",
     "faq": [
@@ -401,17 +420,17 @@
           {
             "@type": "HowToStep",
             "name": "Pick a video",
-            "text": "Open Make Video to GIF and choose a video from your library, or share one movie into the app from Photos or Files."
+            "text": "Pick a video from your library, or share one movie into the app from Photos, Files or another app."
           },
           {
             "@type": "HowToStep",
-            "name": "Trim and adjust",
-            "text": "Trim to the seconds you need, crop, and set frames per second, loop count and encoder in GIF settings."
+            "name": "Trim to the seconds you need",
+            "text": "Trim to the seconds you need and crop with an aspect preset. Then set FPS, loop count and encoder in GIF settings."
           },
           {
             "@type": "HowToStep",
-            "name": "Convert and share",
-            "text": "Tap Convert to GIF, then send the GIF from the share sheet or save it to Photos."
+            "name": "Tap Convert to GIF",
+            "text": "Tap Convert to GIF, then share the file to Messages, Mail, AirDrop, Discord or Slack, or save it to Photos."
           }
         ]
       }

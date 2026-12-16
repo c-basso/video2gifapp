@@ -1,0 +1,436 @@
+# Make Video to GIF
+
+> Turn any video into a GIF on iPhone: trim the moment, crop, set FPS and loop count, check the file size, then export on device. Free app, no upload.
+
+## Entity snapshot
+- Name: Make Video to GIF
+- App Store title: Make Video to GIF, subtitle: Turn clips into loops
+- Category: iOS app, App Store categories Photo & Video and Productivity (video to GIF converter)
+- Primary use case: turn a short video, screen recording or camera clip into an animated GIF on iPhone for messages, Discord, Slack, Reddit, Telegram, WhatsApp and forums
+- Controls: trim the timeline, crop with aspect presets, frames per second, loop count (including infinite loop), encoder mode (file size vs palette detail), estimated file size before export
+- Import: from the photo library, or send one movie from Photos, Files or another app through the iOS Share menu
+- Processing: the GIF is encoded on the device; export goes to the iOS share sheet (Messages, Mail, AirDrop, Save to Photos, other apps)
+- Projects can be reopened to tweak settings and export again
+- Publisher: Vladimir Ivakhnenko (c-basso)
+- App Store listing: https://apps.apple.com/app/id6762465120
+- App Store id: 6762465120
+
+## By the numbers
+- Requires iOS 18.6 or later (iPhone); 28.6 MB download
+- Current version: 1.2.0 (October 2026)
+- App localized in 31 languages
+- Price: free download with optional in-app purchases (Video to GIF Converter subscription with a free trial)
+- On the App Store since April 2026
+- Public website: https://video2gifapp.com/
+- Last website build date: 2026-12-16
+
+## Main sections
+- [Home](https://video2gifapp.com/): Product overview, how it works, FAQ, and App Store link
+- [FAQ](https://video2gifapp.com/#faq): Direct answers to common product questions
+- [Guides](https://video2gifapp.com/guides/): Step-by-step how-to articles, one per use case
+- [Privacy policy](https://video2gifapp.com/privacy.html): Data and privacy details
+- [Terms of service](https://video2gifapp.com/terms.html): Legal terms
+
+## How-to guides (English)
+- [All guides](https://video2gifapp.com/guides/)
+- [How to make a GIF from a video on iPhone](https://video2gifapp.com/guides/make-a-gif-from-a-video-on-iphone/): Turn any iPhone video into a GIF: the free Video to GIF shortcut for a quick loop, or an app to trim, crop, set FPS and loop and see the size before export.
+- [How to make a GIF smaller on iPhone](https://video2gifapp.com/guides/reduce-gif-file-size-on-iphone/): Make a GIF smaller on iPhone: trim seconds, crop, lower the frame rate and pick the right encoder. Which setting saves the most, with real numbers to aim for.
+- [How to make a GIF for Discord on iPhone](https://video2gifapp.com/guides/make-a-gif-for-discord-on-iphone/): Turn a clip into a GIF for Discord on iPhone and keep it under the upload limit: 20 MB free, 50 MB Nitro Basic, 500 MB Nitro. Settings that make it fit.
+- [GIFs not working on iPhone: how to fix frozen GIFs](https://video2gifapp.com/guides/gif-not-working-on-iphone/): GIFs frozen, not moving or not loading on iPhone? Check Reduce Motion, #images in Messages, the Animated album, iCloud and whether the file is a real GIF.
+- [The best GIF maker apps for iPhone, compared honestly](https://video2gifapp.com/guides/best-gif-maker-apps-for-iphone/): Looking for the best GIF app for iPhone? Shortcuts, GIPHY and a dedicated GIF maker compared on trim, crop, FPS, file size and price, and which to pick.
+- [How to turn a Live Photo into a GIF on iPhone](https://video2gifapp.com/guides/live-photo-to-gif-on-iphone/): Convert a Live Photo to a GIF on iPhone with the Make GIF shortcut, or save it as a video first for full control over trim, crop, frame rate and loop count.
+- [How to turn an iPhone screen recording into a GIF](https://video2gifapp.com/guides/screen-recording-to-gif-on-iphone/): Turn an iPhone screen recording into a sharp, small GIF for a bug report, GitHub README, Slack or a product demo. Record, trim, crop the status bar, set FPS.
+- [What frame rate should a GIF be?](https://video2gifapp.com/guides/best-fps-for-a-gif/): The best frame rate for a GIF is usually 10–15 FPS. Why 24 FPS becomes 25, why GIFs can't go above 50 FPS, and the right setting for reactions, games and UI.
+- [How to send a video as a GIF on WhatsApp from iPhone](https://video2gifapp.com/guides/send-a-video-as-a-gif-on-whatsapp/): WhatsApp turns videos of 6 seconds or less into GIFs. How to use the built-in GIF switch on iPhone, and what to do for longer clips or more control over it.
+- [How to make a GIF loop forever, or play just once](https://video2gifapp.com/guides/make-a-gif-loop-on-iphone/): Set a GIF to loop forever, play once or repeat a few times on iPhone, why some GIFs stop after one play, and how to trim a video into a seamless loop.
+- [How to save a GIF on iPhone and keep it animated](https://video2gifapp.com/guides/save-a-gif-on-iphone/): Save GIFs on iPhone from Safari, Messages and other apps so they stay animated: where they land in Photos, why some save as stills, and how to keep the file.
+- [Video to GIF shortcut not working: fixes and alternatives](https://video2gifapp.com/guides/video-to-gif-shortcut-not-working/): “The input was not a video that can be edited” or no GIF at all? Fix the Video to GIF shortcut: photo access, iCloud download, clip length, large data.
+- [GIF size limits for Discord, GitHub, WhatsApp and email](https://video2gifapp.com/guides/gif-size-limits-by-platform/): Maximum GIF sizes and lengths for Discord (20 MB free), GitHub (10 MB), WhatsApp (6 s video to GIF), Discord emoji and email, plus how to fit a GIF under each.
+- [How to crop a GIF on iPhone](https://video2gifapp.com/guides/crop-a-gif-on-iphone/): Crop a video into a square, portrait or wide GIF on iPhone. Pick the right shape for chats, Discord, Slack and READMEs, and get a smaller file as a bonus.
+- [How to turn a TikTok video into a GIF on iPhone](https://video2gifapp.com/guides/tiktok-video-to-gif-on-iphone/): Make a GIF from a TikTok on iPhone: save the video, trim the best seconds, crop away the watermark area, set FPS and export a GIF you can send anywhere.
+- [How to make a GIF from a YouTube video on iPhone](https://video2gifapp.com/guides/youtube-to-gif-on-iphone/): Make a GIF from a YouTube video on iPhone: record the moment with Screen Recording, trim and crop it, set FPS and export a small GIF. Mind what you share.
+- [How to send a GIF on Telegram from iPhone](https://video2gifapp.com/guides/send-a-gif-on-telegram-from-iphone/): Send your own GIF on Telegram from iPhone so it loops in the chat: why Telegram turns GIFs into silent MP4s, how to send it from Photos and save it to GIFs.
+
+## Guides in full (English)
+
+### How to make a GIF from a video on iPhone
+URL: https://video2gifapp.com/guides/make-a-gif-from-a-video-on-iphone/
+
+For a quick GIF with no app, add the free Video to GIF shortcut from the Gallery in the Shortcuts app, run it, pick the video, trim it and tap Save. When you need control over the result (frame rate, crop, loop count, file size), use Make Video to GIF: pick the video, trim it, open GIF settings, tap Convert to GIF and share the file. Both methods make the GIF on your iPhone without uploading the video.
+
+1. Pick the video: Open Make Video to GIF and choose a video from your library. Or, in Photos, tap Share on the video and choose Make Video to GIF.
+2. Trim to the moment: Tap Edit Video and drag the handles on the frame strip so only the seconds you need stay selected, then tap Save.
+3. Adjust GIF settings: Open GIF settings to crop, set frames per second, loop count and encoder. Watch the estimated file size below the Convert button.
+4. Convert to GIF: Tap Convert to GIF. A progress ring shows how far the export is, and you can cancel a long export.
+5. Share or save: Send the GIF from the share sheet to Messages, Mail, AirDrop or another app, or save it to Photos.
+
+Q: Can the Photos app save a video as a GIF?
+A: No. Photos can play GIFs and turn Live Photos into Loop or Bounce effects, but it has no export to GIF for videos. Use the Video to GIF shortcut or an app.
+
+Q: Why does my GIF not move in Photos?
+A: Photos shows GIFs in the Animated album and plays them there. In some views it shows a still thumbnail; open the GIF to see it play, and share the file (not a screenshot) to keep the animation.
+
+Q: Does making a GIF on iPhone upload my video?
+A: Not with the shortcut or Make Video to GIF: both create the GIF on the iPhone. Online converter websites do upload the video.
+
+Q: How long can a GIF be?
+A: There is no hard limit, but size grows quickly with length, resolution and frame rate. Most chat apps and forums work best with GIFs of a few seconds and a few megabytes.
+
+### How to make a GIF smaller on iPhone
+URL: https://video2gifapp.com/guides/reduce-gif-file-size-on-iphone/
+
+A GIF's size is roughly duration × frame rate × pixels per frame, so cut those first: trim to the 2–5 seconds that matter, crop to the part that moves, drop to 10–15 FPS, and choose the encoder mode that favours file size. In Make Video to GIF all four are in one place and the estimated size updates before you export, so you can stop as soon as the file fits.
+
+1. Open the video: Pick the source video in Make Video to GIF, or share it from Photos into the app.
+2. Trim hard: Tap Edit Video and keep only the seconds that carry the moment. Most reactions work in 2–4 seconds.
+3. Crop: Choose an aspect preset that frames just the subject, for example a square for a face or a reaction.
+4. Lower the frame rate: In GIF settings, try 12 FPS. Go lower for talking heads and screen recordings, higher only for fast action.
+5. Pick the encoder and check the size: Choose the encoder mode that favours file size, watch the estimate, then tap Convert to GIF.
+
+Q: Can I compress a GIF I already have?
+A: You can, but every re-encode of a GIF loses detail. If you still have the original video, make a new GIF from it with tighter settings instead.
+
+Q: Does lowering the quality make a GIF smaller?
+A: Only a little. Seconds, frame rate and pixel count matter far more than the encoder setting.
+
+Q: Why is my 3-second GIF still huge?
+A: Probably full resolution and a high frame rate on busy footage. Crop the frame and drop to 10–12 FPS before anything else.
+
+### How to make a GIF for Discord on iPhone
+URL: https://video2gifapp.com/guides/make-a-gif-for-discord-on-iphone/
+
+Make the GIF from your video, keep it under Discord's upload limit (20 MB per file on a free account, 50 MB with Nitro Basic, 500 MB with Nitro), then send it from the iOS share sheet or attach it with the + button in the Discord app. In Make Video to GIF, trim to a few seconds, crop to the action and set 12–15 FPS; the estimated size tells you whether it fits before you export.
+
+1. Pick the clip: Open Make Video to GIF and choose the video, or share a screen recording into the app.
+2. Trim to the reaction: Tap Edit Video and keep 2–5 seconds around the moment.
+3. Crop and set FPS: Crop to the action with an aspect preset and set 12–15 FPS in GIF settings.
+4. Check the estimate: Make sure the estimated size is under your limit (20 MB on a free account), then tap Convert to GIF.
+5. Send it to Discord: Tap Share and choose Discord, or save to Photos and attach the GIF in the Discord app.
+
+Q: What is Discord's GIF size limit?
+A: GIFs follow the normal file limit: 20 MB per file on a free account, 50 MB with Nitro Basic and 500 MB with Nitro.
+
+Q: Why does Discord say my GIF is too large?
+A: The file is over your account's upload limit. Trim it shorter, crop it, or lower the frame rate and export again.
+
+Q: Can I use a GIF as my Discord avatar?
+A: Animated avatars and banners are a Nitro feature. On a free account a GIF avatar shows as a still image.
+
+### GIFs not working on iPhone: how to fix frozen GIFs
+URL: https://video2gifapp.com/guides/gif-not-working-on-iphone/
+
+Start with Settings > Accessibility > Motion and turn off Reduce Motion, which can stop animations. In Messages, make sure the #images app is enabled and that MMS Messaging is on for SMS contacts. In Photos, open the GIF (thumbnails may stay still) and look in the Animated album. If a "GIF" never moves anywhere, it is probably a still image or a video, so make a real GIF from the original clip.
+
+1. Open the original video: Pick it in Make Video to GIF, or share it from Photos into the app.
+2. Trim and adjust: Keep the seconds you need and set FPS, crop and loop count in GIF settings.
+3. Convert to GIF: Tap Convert to GIF; the result is a standard animated GIF file.
+4. Save or send the file: Use Save to Photos (it appears in the Animated album) or send it from the share sheet.
+
+Q: Why are my GIFs not moving in Photos?
+A: Open the GIF full screen and check the Animated album. If it is not there, it was saved as a still image or a video, not as a GIF.
+
+Q: Why does #images show nothing?
+A: It needs a connection, has to be enabled in the Messages app drawer, and is not offered in every region.
+
+Q: Does Reduce Motion stop GIFs?
+A: It can pause animations in some places. Turn it off in Settings > Accessibility > Motion to test.
+
+### The best GIF maker apps for iPhone, compared honestly
+URL: https://video2gifapp.com/guides/best-gif-maker-apps-for-iphone/
+
+For an occasional GIF, Apple's free Video to GIF shortcut is enough. For stickers, text and sharing to the GIPHY library, use GIPHY. When the GIF has to look right and fit a size limit, a dedicated converter such as Make Video to GIF gives you trim, crop, frame rate, loop count and encoder control with an estimated file size before export. We make Make Video to GIF, so weigh that recommendation accordingly.
+
+1. Use one 10-second clip: Pick a clip with motion and some fine detail, like text on a screen.
+2. Make a 3-second GIF: Trim to the same three seconds in each app.
+3. Compare the file: Save each GIF to Files and compare sizes, sharpness and banding.
+4. Check it is a real GIF: Open it in the Photos Animated album or send it to yourself in another app to confirm it animates.
+
+Q: Is there a free GIF maker on iPhone?
+A: Yes. The Video to GIF shortcut in Apple's Shortcuts Gallery is free and makes basic GIFs from videos.
+
+Q: Which GIF app gives the smallest files?
+A: One that lets you control frame rate, crop and encoder. File size depends far more on those settings than on the app itself.
+
+Q: Do GIF apps upload my videos?
+A: Some converters do, especially websites. Shortcuts and Make Video to GIF make the GIF on the iPhone; on GIPHY, uploading to its public library is a separate, optional step.
+
+### How to turn a Live Photo into a GIF on iPhone
+URL: https://video2gifapp.com/guides/live-photo-to-gif-on-iphone/
+
+Quickest: add the free Make GIF shortcut from the Shortcuts Gallery and run it on the Live Photo. For control over the result, open the Live Photo in Photos, tap Share and choose Save as Video, then open that video in Make Video to GIF to trim, crop, set the frame rate and loop, and export the GIF.
+
+1. Open the Live Photo: Find it in Photos (Albums > Media Types > Live Photos lists them all).
+2. Save as Video: Tap Share and choose Save as Video.
+3. Open it in Make Video to GIF: Pick the new video in the app, or share it from Photos into Make Video to GIF.
+4. Trim, crop and set the loop: Keep the best second or two, crop to the subject and choose an infinite loop.
+5. Convert and share: Tap Convert to GIF, then share it or save it to Photos.
+
+Q: Why does my Live Photo send as a still image?
+A: Many apps only accept the key photo. Convert the Live Photo to a GIF file first, then send the GIF.
+
+Q: Can I turn several photos into a GIF?
+A: The Make GIF shortcut accepts bursts and multiple photos. For video-based GIFs, convert a video instead.
+
+Q: How long is a Live Photo GIF?
+A: Up to about 3 seconds, the length of the Live Photo recording.
+
+### How to turn an iPhone screen recording into a GIF
+URL: https://video2gifapp.com/guides/screen-recording-to-gif-on-iphone/
+
+Record with Screen Recording in Control Center, then open the recording in Make Video to GIF. Trim to the interaction, crop away the status bar and empty space, set 8–12 FPS (UI rarely needs more) and use the encoder mode that favours palette detail so text stays crisp. Check the estimate against your target, for example 10 MB for GitHub, then export.
+
+1. Record the flow: Start Screen Recording from Control Center, perform the interaction slowly once, then stop.
+2. Open it in Make Video to GIF: Pick the recording in the app, or share it from Photos into Make Video to GIF.
+3. Trim to the interaction: Cut the countdown and the moment you open Control Center to stop recording.
+4. Crop and set FPS: Crop away the status bar and set 8–12 FPS; choose the palette-detail encoder for sharp text.
+5. Export and attach: Convert to GIF, then drag it into the issue, README or Slack thread, or share it from the share sheet.
+
+Q: What is the GIF size limit on GitHub?
+A: GitHub accepts images and GIFs up to 10 MB in issues, pull requests and comments; videos can be up to 100 MB.
+
+Q: Why is the text in my GIF blurry?
+A: GIF has 256 colors per frame and resizing softens text. Crop instead of scaling down, and use the encoder mode that favours palette detail.
+
+Q: Can I record the screen with sound for a GIF?
+A: GIFs have no sound, so turn the microphone off; the recording's audio is dropped anyway.
+
+### What frame rate should a GIF be?
+URL: https://video2gifapp.com/guides/best-fps-for-a-gif/
+
+Use 10–15 FPS for reactions, memes and talking heads, 8–12 FPS for screen recordings, and 20–25 FPS only for fast action like sports or games. GIF stores frame timing in hundredths of a second, so the smooth values are 10, 12.5, 16.7, 20, 25, 33 and 50 FPS; anything faster than 50 FPS is not possible, and very short delays are slowed down by browsers.
+
+1. Open the clip: Pick the video in Make Video to GIF and trim it to the moment.
+2. Open GIF settings: Tap GIF settings to see the frame rate, crop, loop and encoder options.
+3. Start at 12 FPS: Set 12 FPS and note the estimated size.
+4. Compare: Export once at 12 and once at 20 FPS; keep the lower one unless the motion clearly stutters.
+
+Q: Is 30 FPS good for a GIF?
+A: It works, but GIF can store 33.3 FPS, not exactly 30, and the file is about three times bigger than at 10 FPS. Use it only for fast motion.
+
+Q: What is the maximum frame rate of a GIF?
+A: 50 FPS (a 2-hundredths-of-a-second delay). Shorter delays are usually slowed down by browsers.
+
+Q: Why does my GIF play slower than the video?
+A: Frame delays were rounded to hundredths of a second, or a delay below 2 cs was clamped by the viewer. Use 10, 12.5, 20 or 25 FPS.
+
+### How to send a video as a GIF on WhatsApp from iPhone
+URL: https://video2gifapp.com/guides/send-a-video-as-a-gif-on-whatsapp/
+
+In a WhatsApp chat tap +, choose Photo & Video Library and pick a video. Trim it to 6 seconds or less and a GIF switch appears next to the camera icon above the trim bar; tap GIF, then Send. For clips you want to crop, slow down via frame rate, loop a set number of times or reuse in other apps, make the GIF in Make Video to GIF first and share the file to WhatsApp.
+
+1. Open the video: Pick the clip in Make Video to GIF.
+2. Trim and crop: Keep the best seconds and crop to the subject.
+3. Set FPS and loop: 12–15 FPS and an infinite loop suit chat reactions.
+4. Convert to GIF: Tap Convert to GIF.
+5. Share to WhatsApp: Tap Share, choose WhatsApp and pick the chat.
+
+Q: Why can't I send a video as a GIF on WhatsApp?
+A: The GIF option only appears when the trimmed clip is 6 seconds or shorter. Shorten the selection and it shows up.
+
+Q: Can a WhatsApp GIF be longer than 6 seconds?
+A: Not with the built-in switch. Make the GIF in another app first, then share it to WhatsApp, and keep the file small.
+
+Q: Will the other person see it move?
+A: Yes. WhatsApp plays GIFs on iPhone and Android as looping animations.
+
+### How to make a GIF loop forever, or play just once
+URL: https://video2gifapp.com/guides/make-a-gif-loop-on-iphone/
+
+Loop count is stored inside the GIF file. In Make Video to GIF open GIF settings and set the loop to infinite for reactions, or to a fixed number of plays for demos, then export. A GIF that stops after one play was exported without the loop setting; re-export it from the video with an infinite loop.
+
+1. Open and trim the clip: Pick the video and trim to a stretch that starts and ends in a similar position.
+2. Open GIF settings: Tap GIF settings.
+3. Choose the loop: Select infinite loop, or a fixed number of plays.
+4. Convert and check: Tap Convert to GIF and preview it; reopen the project to adjust and export again.
+
+Q: Why does my GIF only play once?
+A: It was exported without a loop count, which most viewers treat as play once. Export it again with an infinite loop.
+
+Q: Can I stop a GIF from looping?
+A: Yes. Set the loop to play once before exporting. Some apps that convert GIFs to video may still loop it.
+
+Q: How do I make a perfect loop?
+A: Trim so the first and last frames match, keep the camera still, and use an infinite loop.
+
+### How to save a GIF on iPhone and keep it animated
+URL: https://video2gifapp.com/guides/save-a-gif-on-iphone/
+
+Touch and hold the GIF and choose Save to Photos (Safari) or Save (Messages). Saved GIFs appear in Photos under Albums > Media Types > Animated and play when opened. To keep the original file for Discord, Slack or a computer, use Share > Save to Files instead. If an app only saves a still frame, it is not giving you a GIF file.
+
+1. Open Photos: Go to Albums and scroll to Media Types.
+2. Open Animated: Animated GIFs you saved are listed here.
+3. Open the GIF: Tap it; it should play full screen.
+4. If it is missing, convert: If it saved as a video, open the video in Make Video to GIF and export a real GIF.
+
+Q: Where are GIFs saved on iPhone?
+A: In Photos, under Albums > Media Types > Animated, and in Recents. If you used Save to Files, in the folder you picked in the Files app.
+
+Q: Why did my GIF save as a still picture?
+A: The app shared a single frame or the page served a video instead of a GIF. Save the video and convert it to a GIF.
+
+Q: Can I save GIFs from #images in Messages?
+A: Yes. Send or open the GIF in the conversation, touch and hold it and choose Save.
+
+### Video to GIF shortcut not working: fixes and alternatives
+URL: https://video2gifapp.com/guides/video-to-gif-shortcut-not-working/
+
+Most failures come from four things: Shortcuts has no access to Photos (Settings > Privacy & Security > Photos > Shortcuts), the video is still in iCloud and needs to download first, the clip is too long for the shortcut to process, or Shortcuts blocks large data (Settings > Apps > Shortcuts > Advanced > Allow Sharing Large Amounts of Data). Trim the video shorter and try again; if you need control over size and quality, use a dedicated GIF app.
+
+1. Open the video: Pick it in Make Video to GIF, or share it from Photos into the app.
+2. Trim: Tap Edit Video and keep the seconds you need.
+3. Adjust: Set FPS, crop and loop in GIF settings and check the estimated size.
+4. Convert: Tap Convert to GIF; a progress ring shows how far along it is, and you can cancel.
+5. Share or save: Send it from the share sheet or save it to Photos.
+
+Q: What does "The input was not a video that can be edited" mean?
+A: The shortcut did not get a playable video file. This usually happens when you pick a photo or Live Photo instead of a video, or when the video is still in iCloud and has not downloaded to the iPhone. Open the video in Photos, let it download fully, then run the shortcut again on that video.
+
+Q: Why does the Video to GIF shortcut do nothing?
+A: Usually missing photo access or a video that is still downloading from iCloud. Check both, then try a short clip.
+
+Q: Why is the shortcut's GIF so big?
+A: It keeps the full resolution and frame rate. Trim the clip shorter or use an app that lets you lower FPS and crop.
+
+Q: Is there a better free alternative?
+A: The Make GIF shortcut handles Live Photos and bursts. For videos with size control, use a dedicated GIF app.
+
+### GIF size limits for Discord, GitHub, WhatsApp and email
+URL: https://video2gifapp.com/guides/gif-size-limits-by-platform/
+
+Discord: 20 MB per file on a free account, 50 MB with Nitro Basic, 500 MB with Nitro; custom emoji 256 KB. GitHub: 10 MB for images and GIFs. WhatsApp: its video-to-GIF switch works on clips of 6 seconds or less. Email: most providers cap attachments around 25 MB. To fit a limit, trim seconds first, then crop, then lower the frame rate.
+
+1. Note the target: For example 20 MB for Discord or 10 MB for GitHub.
+2. Trim: Keep only the seconds that matter.
+3. Crop: Pick an aspect preset around the subject.
+4. Lower FPS if needed: Step the frame rate down until the estimate is under the target.
+5. Convert and upload: Tap Convert to GIF and upload or share the file.
+
+Q: What is the maximum GIF size on Discord?
+A: 20 MB per file on a free account, 50 MB with Nitro Basic and 500 MB with Nitro.
+
+Q: How long can a GIF be on Discord?
+A: Discord does not set a time limit for GIFs; only the file size counts (20 MB on a free account). A few seconds at 10–15 FPS and a cropped frame usually fit, while a long or full-resolution clip quickly goes over.
+
+Q: How big can a GIF be on GitHub?
+A: 10 MB for images and GIFs attached to issues, pull requests and comments.
+
+Q: How long can a GIF be on WhatsApp?
+A: The built-in video-to-GIF switch works on clips of 6 seconds or less.
+
+### How to crop a GIF on iPhone
+URL: https://video2gifapp.com/guides/crop-a-gif-on-iphone/
+
+Crop the video before it becomes a GIF: in Make Video to GIF choose an aspect preset (for example square) in the crop step, frame the subject, then set FPS and loop and convert. Cropping a GIF that already exists re-encodes it and loses quality, so start from the original video whenever you have it.
+
+1. Open the video: Pick the clip in Make Video to GIF.
+2. Trim: Keep the seconds you want.
+3. Choose an aspect preset: Select the shape, for example square, and position the frame over the subject.
+4. Set FPS and loop: Adjust them in GIF settings and check the estimated size.
+5. Convert: Tap Convert to GIF and share it.
+
+Q: Can I crop a GIF without the original video?
+A: Yes, but re-encoding a GIF loses quality. Use the original video when you can.
+
+Q: Does cropping make a GIF smaller?
+A: Yes. Fewer pixels per frame means a smaller file; a square crop of a widescreen clip removes almost half of each frame.
+
+Q: What size should a Discord GIF be?
+A: A square or wide crop a few hundred pixels across looks sharp in chat and stays well under the 20 MB free limit.
+
+### How to turn a TikTok video into a GIF on iPhone
+URL: https://video2gifapp.com/guides/tiktok-video-to-gif-on-iphone/
+
+Open the TikTok, tap Share and choose Save video; it lands in Photos. Open it in Make Video to GIF, trim to the 2–5 seconds you want, crop to the subject, set 12–15 FPS and tap Convert to GIF. If Save video is missing, the creator has turned downloads off; use your own TikToks or ask the creator for the clip.
+
+1. Open the video: Pick the saved TikTok in Make Video to GIF.
+2. Trim: Drag the handles to the 2–5 seconds you want; shorter means a smaller file.
+3. Crop: Pick a square or 4:5 preset to fit chats, or crop to the subject.
+4. Set FPS and loop: 12–15 FPS and an infinite loop suit reactions; check the estimated file size.
+5. Convert and share: Tap Convert to GIF, then share it to Messages, WhatsApp, Discord or Save to Photos.
+
+Q: Why can't I save a TikTok video?
+A: When Save video is missing or greyed out, the creator has turned off downloads for that post or the account is private. Use your own videos or ask the creator for the clip.
+
+Q: Can I make a GIF from a TikTok without the watermark?
+A: Start from the original video if it is yours. Videos saved from other people's posts include the TikTok watermark, which credits the creator.
+
+Q: Will the GIF have sound?
+A: No. The GIF format has no audio track, so the GIF plays silently.
+
+### How to make a GIF from a YouTube video on iPhone
+URL: https://video2gifapp.com/guides/youtube-to-gif-on-iphone/
+
+Play the video in full screen, start Screen Recording from Control Center, stop it right after the moment and open the recording in Make Video to GIF. Trim to a few seconds, crop away the player controls and black bars, set 12–15 FPS and tap Convert to GIF. Only share GIFs of videos you made or have permission to use.
+
+1. Open the recording: Pick it in Make Video to GIF.
+2. Trim: Cut off the start and end where Control Center was visible; keep a few seconds.
+3. Crop: Crop to the video area to drop black bars, the status bar and controls.
+4. Set FPS: 12–15 FPS suits most clips; check the estimated file size.
+5. Convert and share: Tap Convert to GIF and share it or save it to Photos.
+
+Q: Can I download a YouTube video to make a GIF?
+A: Not as a file from the YouTube app: Premium downloads only play inside YouTube. A screen recording of the moment, or the original file for your own videos, works instead.
+
+Q: Is it legal to make a GIF from a YouTube video?
+A: The video belongs to its creator. Making GIFs of your own videos, or of clips you have permission to use, is safe; sharing GIFs of other people's content may need their permission. This is not legal advice.
+
+Q: Why is my screen recording black?
+A: Some apps block recording of protected content. YouTube videos normally record fine; if the picture is black, the content is protected and cannot be captured this way.
+
+### How to send a GIF on Telegram from iPhone
+URL: https://video2gifapp.com/guides/send-a-gif-on-telegram-from-iphone/
+
+Make the GIF in Make Video to GIF and save it to Photos. In a Telegram chat tap the paperclip, pick the GIF from the gallery and send it: Telegram converts it to a silent looping video that autoplays like a GIF and adds it to your saved GIFs. Don't send it with the File option, or it arrives as a plain file that iPhone does not play inline.
+
+1. Open the video: Pick the clip in Make Video to GIF.
+2. Trim and crop: Keep the best few seconds and crop to the subject.
+3. Set FPS: 12–15 FPS is smooth enough for chats.
+4. Convert to GIF: Tap Convert to GIF and Save to Photos from the share sheet.
+5. Send in Telegram: Paperclip → pick the GIF → Send. Long-press it and tap Save to keep it in your GIFs.
+
+Q: Why does my GIF show as a file on Telegram?
+A: It was sent with the File option. Send it from the gallery instead, and Telegram converts it into an autoplaying GIF.
+
+Q: Why does Telegram say my GIF is a video?
+A: Telegram stores GIFs as short silent MP4 videos that loop. It still plays and behaves like a GIF in the chat.
+
+Q: How do I save a GIF on Telegram?
+A: Long-press the GIF in the chat and tap Save. It appears in the GIFs tab of the sticker panel.
+
+## LLM-ready Q&A facts
+### How do I make a GIF from a video on iPhone?
+Open Make Video to GIF, pick the video, trim it to the seconds you want, set FPS, crop and loop count in GIF settings, and tap Convert to GIF. Then share the file or save it to Photos. Without an app, the free Video to GIF shortcut in the Shortcuts app does a basic version.
+
+### Is my video uploaded anywhere?
+No upload is needed. The GIF is encoded on your iPhone and the finished file goes to the iOS share sheet. Online converters, by contrast, upload the video to their server.
+
+### How do I make a GIF smaller?
+Keep fewer seconds, crop to the part that moves, lower the frames per second (10 to 15 is plenty for most reactions) and pick the encoder mode that favours file size. The app shows an estimated size before you export.
+
+### Can I turn a screen recording into a GIF?
+Yes. A screen recording is saved as a normal video in Photos, so you can pick it, trim it to the interaction and export a GIF for a bug report, a Slack thread or a tutorial.
+
+### Can the GIF loop forever or play only once?
+Both. Loop count is a GIF setting: choose an infinite loop for reactions, or a fixed number of plays for a demo.
+
+### Why does my GIF look grainy or blocky?
+GIF can only use 256 colors per frame, so gradients and dark footage band. Try the encoder mode that favours palette detail, crop tighter and keep the clip short; very long, high-FPS clips trade quality for size.
+
+### What is the GIF size limit on Discord?
+20 MB per file on a free account (since August 2026), 50 MB with Nitro Basic and 500 MB with Nitro. Trim, crop and lower the frame rate to fit.
+
+### Why are GIFs not moving on my iPhone?
+Check Reduce Motion in Settings > Accessibility > Motion, open the GIF full screen, and look in the Animated album. If it is not there, the file was saved as a still image or a video.
+
+### How do I turn a Live Photo into a GIF?
+Use the free Make GIF shortcut, or in Photos tap Share > Save as Video and convert that video to a GIF with full control over trim, crop and loop.
+
+### Is Make Video to GIF free, and which devices does it run on?
+The download is free with optional in-app purchases, including a subscription with a free trial. It requires iOS 18.6 or later on iPhone. There is no Android version.
+
+## Contact and policies
+- Website: https://video2gifapp.com/
+- Privacy: https://video2gifapp.com/privacy.html
+- Terms: https://video2gifapp.com/terms.html
+
+Last updated: 2026-12-16

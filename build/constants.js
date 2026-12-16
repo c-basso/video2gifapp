@@ -137,6 +137,7 @@ const GUIDE_HUBS = GUIDE_LANGUAGES.map((lang) => ({
 
 const ADDITIONAL_URLS = [
     `${SITE_URL}llms.txt`,
+    `${SITE_URL}llms-full.txt`,
     ...GUIDE_HUBS.map(({ url }) => url),
     ...GUIDE_URLS.map(({ url }) => url)
 ];
@@ -203,16 +204,6 @@ const SHARED_SITE_META = {
     twitter_image_height: '539'
 };
 
-// https://www.indexnow.org/searchengines.json
-const INDEX_NOW_ENGINES = [
-    'indexnow.yep.com',
-    'search.seznam.cz',
-    'searchadvisor.naver.com',
-    'indexnow.amazonbot.amazon',
-    'api.indexnow.org',
-    'yandex.com',
-    'bing.com'
-];
 
 module.exports = {
     SITE_URL,
@@ -238,7 +229,6 @@ module.exports = {
     getGuideSlugs,
     guideUrlForSlug,
     INDEX_NOW_KEY,
-    INDEX_NOW_ENGINES,
     ADDITIONAL_URLS,
     SHARED_SITE_META,
     FOOTER_PRIVACY_URL,
