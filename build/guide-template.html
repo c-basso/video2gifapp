@@ -75,6 +75,16 @@
               </table>
             </div>
             {{/if}}
+            {{#if section.figures}}
+            <div class="guide-gallery">
+              {{#each section.figures as |fig|}}
+              <figure class="guide-gallery-item">
+                <img src="{{fig.src}}" alt="{{fig.alt}}" width="{{fig.width}}" height="{{fig.height}}" loading="lazy" decoding="async" />
+                <figcaption>{{fig.caption}}</figcaption>
+              </figure>
+              {{/each}}
+            </div>
+            {{/if}}
             {{#if section.note}}
             <p class="guide-note">{{section.note}}</p>
             {{/if}}

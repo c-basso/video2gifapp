@@ -1,0 +1,248 @@
+{
+  "priority": 8,
+  "keyword": "gif fps",
+  "keywords": "gif fps, best fps for gif, fps counter gif, 60fps gif, 30fps vs 60fps vs 120fps gif, gif frame rate, how many fps gif, 50 fps gif, gif frame delay",
+  "title": "GIF FPS: 30 vs 60 vs 120fps, Best Frame Rate + FPS Counter GIFs",
+  "description": "Why a 60fps GIF is not possible, the frame rates a GIF really plays (50, 33, 25, 20, 10), the best FPS per clip type, and test GIFs with a frame counter.",
+  "h1": "GIF FPS: what frame rates a GIF can really play",
+  "eyebrow": "Frame rate",
+  "card_title": "GIF FPS: 30 vs 60 vs 120",
+  "card_summary": "Why 60fps GIFs don't exist, the real frame rates, and test GIFs with a frame counter.",
+  "quick_answer": "A GIF cannot play at 60 or 120 fps. Each GIF frame stores a delay in hundredths of a second, so the possible rates are 100 divided by a whole number: 50, 33.3, 25, 20, 16.7, 12.5 and 10 fps. Browsers slow delays of 0 or 1 hundredth down to a tenth of a second, so 50 fps is the practical maximum. For most GIFs, 10–20 fps is the best balance of smoothness and file size.",
+  "intro": [
+    "Video players talk in frames per second; GIFs do not. A GIF stores, for every frame, how long to show it, in hundredths of a second. That one detail explains why “60 fps GIF” settings often play slower than 25 fps, and why GIF frame rates come out as odd numbers.",
+    "Below: the frame rates a GIF can actually have, test GIFs with a frame counter so you can see each one, and the best FPS for common kinds of clips."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/2.webp",
+    "alt": "GIF settings in Make Video to GIF with Convert to GIF and an estimated file size of 4.8 MB",
+    "caption": "Frames per second is one of the GIF settings; the estimated size updates as you change it.",
+    "hide_in_article": true
+  },
+  "sections": [
+    {
+      "id": "real-frame-rates",
+      "heading": "The frame rates a GIF can really play",
+      "paragraphs": [
+        "A frame delay is a whole number of centiseconds (hundredths of a second). The frame rate is 100 divided by that number:"
+      ],
+      "table": {
+        "head": [
+          "Frame delay",
+          "Frame rate",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "1 cs",
+            "100 fps (in theory)",
+            "Browsers and most apps play it as 10 cs, so it ends up at 10 fps"
+          ],
+          [
+            "2 cs",
+            "50 fps",
+            "The fastest rate that plays reliably"
+          ],
+          [
+            "3 cs",
+            "33.3 fps",
+            "What a “30 fps” GIF usually becomes"
+          ],
+          [
+            "4 cs",
+            "25 fps",
+            "What a “24 fps” GIF usually becomes"
+          ],
+          [
+            "5 cs",
+            "20 fps",
+            "Smooth for most motion"
+          ],
+          [
+            "6 cs",
+            "16.7 fps",
+            "Close to 15 fps"
+          ],
+          [
+            "8 cs",
+            "12.5 fps",
+            "Close to 12 fps"
+          ],
+          [
+            "10 cs",
+            "10 fps",
+            "Fine for reactions and screen recordings"
+          ]
+        ]
+      },
+      "note": "Some encoders get an in-between rate by mixing delays, for example 3, 3 and 4 cs to average 30 fps. That works, but the motion is slightly uneven."
+    },
+    {
+      "id": "fps-counter-gifs",
+      "heading": "FPS counter test GIFs",
+      "paragraphs": [
+        "Each GIF below runs for two seconds and shows its frame number, and the pink block moves one step per frame. Compare how smooth they look in your browser or on your phone. Feel free to save them to test a chat app or a website: if a GIF plays slower there than here, that app is changing the frame timing."
+      ],
+      "figures": [
+        {
+          "src": "/img/fps/gif-fps-10.gif",
+          "alt": "Test GIF at 10 fps with a frame counter from 1 to 20 and a moving block",
+          "width": "320",
+          "height": "128",
+          "caption": "10 fps: 20 frames, 10 cs each."
+        },
+        {
+          "src": "/img/fps/gif-fps-20.gif",
+          "alt": "Test GIF at 20 fps with a frame counter from 1 to 40 and a moving block",
+          "width": "320",
+          "height": "128",
+          "caption": "20 fps: 40 frames, 5 cs each."
+        },
+        {
+          "src": "/img/fps/gif-fps-25.gif",
+          "alt": "Test GIF at 25 fps with a frame counter from 1 to 50 and a moving block",
+          "width": "320",
+          "height": "128",
+          "caption": "25 fps: 50 frames, 4 cs each."
+        },
+        {
+          "src": "/img/fps/gif-fps-33.gif",
+          "alt": "Test GIF at 33.3 fps with a frame counter from 1 to 67 and a moving block",
+          "width": "320",
+          "height": "128",
+          "caption": "33.3 fps: 67 frames, 3 cs each. The closest a GIF gets to 30 fps."
+        },
+        {
+          "src": "/img/fps/gif-fps-50.gif",
+          "alt": "Test GIF at 50 fps with a frame counter from 1 to 100 and a moving block",
+          "width": "320",
+          "height": "128",
+          "caption": "50 fps: 100 frames, 2 cs each. The fastest a GIF plays reliably."
+        },
+        {
+          "src": "/img/fps/gif-fps-60-claimed.gif",
+          "alt": "Test GIF labeled 60 fps with alternating 2 and 1 hundredth delays and a frame counter from 1 to 120",
+          "width": "320",
+          "height": "128",
+          "caption": "“60 fps”: delays alternate 2 and 1 cs. Every 1 cs frame is slowed to 10 cs, so it plays slower than the 50 fps GIF."
+        }
+      ]
+    },
+    {
+      "id": "30-60-120",
+      "heading": "30fps vs 60fps vs 120fps GIF",
+      "paragraphs": [
+        "30 fps: not exact in a GIF. It becomes 33.3 fps (3 cs per frame) or an uneven mix of 3 and 4 cs. It looks smooth, but it stores three times as many frames as a 10 fps GIF, and the file is roughly three times bigger.",
+        "60 fps: not possible. 60 fps needs a delay of 1.67 cs, which a GIF cannot store. Tools that offer 60 fps either round to 50 fps or mix 1 and 2 cs delays, and the 1 cs frames get slowed to 10 cs in browsers, so the GIF stutters and runs slow.",
+        "120 fps: not possible either, for the same reason. Footage shot at 60 or 120 fps (slow-motion or game captures) is still a fine source: the GIF simply keeps fewer of its frames."
+      ]
+    },
+    {
+      "id": "best-fps",
+      "heading": "Best FPS for a GIF",
+      "paragraphs": [
+        "Every frame of a GIF is stored in full, so doubling the frame rate roughly doubles the file size. Pick the lowest rate that still looks smooth for the content:"
+      ],
+      "table": {
+        "head": [
+          "Content",
+          "FPS",
+          "Delay"
+        ],
+        "rows": [
+          [
+            "Reaction, meme, talking head",
+            "10–15",
+            "10, 8 or 7 cs"
+          ],
+          [
+            "Screen recording, UI demo",
+            "8–12",
+            "12–8 cs"
+          ],
+          [
+            "Pets, people moving, dance",
+            "15–20",
+            "7–5 cs"
+          ],
+          [
+            "Sports, games, fast camera moves",
+            "20–25",
+            "5–4 cs"
+          ],
+          [
+            "Smooth showcase, short and small",
+            "33–50",
+            "3–2 cs"
+          ]
+        ]
+      },
+      "note": "A 60 fps video does not need a 60 fps GIF. Most clips look fine at a third or a quarter of the source frame rate."
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: set the frame rate in Make Video to GIF",
+    "intro": "Choose the FPS while you can still see the file size.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pick the video",
+        "text": "Open Make Video to GIF and choose the clip, or share it from Photos into the app."
+      },
+      {
+        "name": "Trim first",
+        "text": "Tap Edit Video and keep only the seconds you need. Fewer seconds leave room for a higher frame rate."
+      },
+      {
+        "name": "Set frames per second",
+        "text": "Open GIF settings and choose the frame rate for the content, using the table above as a starting point."
+      },
+      {
+        "name": "Check the size",
+        "text": "Watch the estimated file size. If it is too big, lower the FPS one step or crop tighter."
+      },
+      {
+        "name": "Convert and test",
+        "text": "Tap Convert to GIF and send it where it will be shown, to see how that app plays it."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "Never ask for 60 fps in a GIF; 50 fps is the ceiling, and 20 fps is smooth enough for almost everything.",
+      "Lowering FPS saves size roughly in proportion: 24 to 12 fps is about half the file.",
+      "Telegram, X and some chat apps turn GIFs into videos, so they may re-time the frames anyway.",
+      "If a fast GIF looks choppy, crop and shorten it before raising the frame rate."
+    ]
+  },
+  "faq": [
+    {
+      "question": "Can a GIF be 60fps?",
+      "answer": "No. GIF frame delays are whole hundredths of a second, so the closest rates are 50 fps (2 cs) and 100 fps (1 cs), and browsers play 1 cs frames at 10 cs. In practice a GIF tops out at 50 fps."
+    },
+    {
+      "question": "What is the best FPS for a GIF?",
+      "answer": "10–15 fps for reactions and screen recordings, 15–20 fps for people and pets moving, and 20–25 fps for sports or games. Higher rates make the file much bigger."
+    },
+    {
+      "question": "Why does my high-FPS GIF play slowly?",
+      "answer": "Its frames have a delay of 0 or 1 hundredth of a second, which browsers and many apps replace with 10 hundredths. Export it again at 50 fps or lower."
+    },
+    {
+      "question": "What is an FPS counter GIF?",
+      "answer": "A test GIF that shows its frame number on every frame, so you can see the real frame rate and whether an app plays it at the intended speed. The ones on this page run at 10, 20, 25, 33.3 and 50 fps."
+    },
+    {
+      "question": "Why are GIF frame rates odd numbers like 33.3 or 16.7?",
+      "answer": "Because the GIF format stores delays in hundredths of a second: 3 cs is 33.3 fps and 6 cs is 16.7 fps. Round numbers such as 30 or 24 fps cannot be stored exactly."
+    }
+  ],
+  "related": [
+    "reduce-gif-file-size-on-iphone",
+    "make-a-gif-from-a-video-on-iphone",
+    "screen-recording-to-gif-on-iphone"
+  ],
+  "published": "2026-12-20",
+  "updated": "2026-12-20"
+}

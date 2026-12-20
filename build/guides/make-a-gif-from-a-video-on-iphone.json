@@ -1,12 +1,12 @@
 {
   "priority": 1,
-  "keyword": "make gif iphone",
-  "keywords": "make gif iphone, video to gif iphone, how to make a gif on iphone, turn video into gif iphone, convert video to gif iphone, gif from video iphone, how to make a gif from a video on iphone, how to create animated gif on iphone, how to turn a video into a gif on iphone, crop gif iphone, square gif iphone, gif aspect ratio, make gif loop forever, loop gif iphone, gif play once",
-  "title": "How to Make a GIF from a Video on iPhone: 2 Easy Ways",
-  "description": "Turn any iPhone video into a GIF: the free Video to GIF shortcut for a quick loop, or an app to trim, crop, set FPS and loop and see the size before export.",
+  "keyword": "how to turn a video into a gif on iphone",
+  "keywords": "how to turn a video into a gif on iphone, how to make a video a gif on iphone, how to make a gif from a video on iphone, how to turn video into gif iphone, how to make video into gif iphone, how to make videos into gifs iphone, how to make gifs on iphone from video, how to convert video to gif on iphone, convert video to gif iphone without app, save video as gif iphone, video to looping gif",
+  "title": "How to Turn a Video into a GIF on iPhone (2 Free Ways)",
+  "description": "How to make a video a GIF on iPhone: the free Video to GIF shortcut, or an app to trim, crop, set FPS and loop count and see the file size before export.",
   "h1": "How to make a GIF from a video on iPhone",
   "eyebrow": "Video to GIF",
-  "card_title": "Make a GIF from a video on iPhone",
+  "card_title": "Turn a video into a GIF on iPhone",
   "card_summary": "Two ways to turn a clip into a GIF: the built-in shortcut, or an app with trim, FPS, crop and loop controls.",
   "quick_answer": "For a quick GIF with no app, add the free Video to GIF shortcut from the Gallery in the Shortcuts app, run it, pick the video, trim it and tap Save. When you need control over the result (frame rate, crop, loop count, file size), use Make Video to GIF: pick the video, trim it, open GIF settings, tap Convert to GIF and share the file. Both methods make the GIF on your iPhone without uploading the video.",
   "intro": [
@@ -20,7 +20,7 @@
   },
   "sections": [
     {
-      "heading": "Method 1: the free Video to GIF shortcut",
+      "heading": "Method 1: convert a video to a GIF without an app (free shortcut)",
       "paragraphs": [
         "The Shortcuts app is built into iOS. Its Gallery includes a ready-made shortcut called Video to GIF:"
       ],
@@ -35,7 +35,7 @@
       "note": "The shortcut does not show the file size and offers no frame rate, crop or loop options in the run itself; changing those means editing the shortcut's actions."
     },
     {
-      "heading": "Method 2: Make Video to GIF, when size and quality matter",
+      "heading": "Method 2: turn a video into a GIF with an app, when size and quality matter",
       "paragraphs": [
         "Make Video to GIF is built around the settings that decide how a GIF looks and how big the file is. You can start in the app, or open the video in Photos, tap Share and send it straight to Make Video to GIF.",
         "Use it when the GIF has to fit an upload limit, when only part of the frame matters (a button in a screen recording, a face in a group clip), or when you want the loop to play a fixed number of times."
@@ -100,7 +100,7 @@
     },
     {
       "id": "loop",
-      "heading": "Loop forever, once, or a few times",
+      "heading": "Make a looping GIF from a video: forever, once or a few times",
       "paragraphs": [
         "Whether a GIF loops is decided by a setting stored inside the file, the loop count, not by the app showing it. Set it in GIF settings before you convert. A GIF that stops after one play was exported without a loop setting; make it again from the video with an infinite loop."
       ],
@@ -135,6 +135,14 @@
       ]
     },
     {
+      "id": "save-video-as-gif",
+      "heading": "Save a video as a GIF on iPhone",
+      "paragraphs": [
+        "Photos has no Save as GIF option, so saving a video as a GIF always means converting it first. Both methods above save the finished GIF to Photos, where it appears under Albums > Media Types > Animated. In Make Video to GIF you can also pick Save to Files in the share sheet to keep the .gif file itself, which is handy for uploading from a computer or attaching to GitHub.",
+        "If you only need a video to loop inside Photos, Live Photos have Loop and Bounce effects, but those stay videos and will not turn into a GIF when you send them."
+      ]
+    },
+    {
       "heading": "Which method should you use?",
       "paragraphs": [
         "Use the shortcut for a one-off loop you will send in Messages, where size rarely matters. Use an app when the GIF is going to Discord, Slack, a forum, a README or an email, where size limits and readability count, or when you make GIFs often enough that re-editing a shortcut gets old.",
@@ -143,7 +151,7 @@
     }
   ],
   "steps": {
-    "heading": "Step by step: make a GIF in Make Video to GIF",
+    "heading": "Step by step: turn a video into a GIF in Make Video to GIF",
     "intro": "About a minute for a short clip.",
     "total_time": "PT1M",
     "items": [
@@ -181,6 +189,14 @@
   },
   "faq": [
     {
+      "question": "How do I make a video a GIF on iPhone without an app?",
+      "answer": "Add the free Video to GIF shortcut from the Gallery in the Shortcuts app, run it, pick the video, trim it and tap Save. The GIF is saved to Photos."
+    },
+    {
+      "question": "Can I save a video as a GIF on iPhone?",
+      "answer": "Not directly from Photos. Convert the video with the Video to GIF shortcut or an app, then save the GIF to Photos or Files."
+    },
+    {
       "question": "Can the Photos app save a video as a GIF?",
       "answer": "No. Photos can play GIFs and turn Live Photos into Loop or Bounce effects, but it has no export to GIF for videos. Use the Video to GIF shortcut or an app."
     },
@@ -215,10 +231,11 @@
   ],
   "related": [
     "reduce-gif-file-size-on-iphone",
-    "best-gif-maker-apps-for-iphone",
+    "best-fps-for-a-gif",
+    "create-a-gif-on-iphone",
     "video-to-gif-shortcut-not-working",
-    "tiktok-video-to-gif-on-iphone"
+    "best-gif-maker-apps-for-iphone"
   ],
   "published": "2026-10-21",
-  "updated": "2026-12-16"
+  "updated": "2026-12-20"
 }

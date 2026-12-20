@@ -1,14 +1,14 @@
 {
   "priority": 6,
   "keyword": "live photo to gif",
-  "keywords": "live photo to gif, convert live photo to gif iphone, live photo gif, make gif from live photo, live photo loop to gif, save live photo as gif",
-  "title": "How to Turn a Live Photo into a GIF on iPhone (3 Ways)",
+  "keywords": "live photo to gif, how to make live photo gif, how to make a live photo a gif on iphone, make live photo into gif, convert live photo to gif iphone, live photo gif, make gif from live photo, live photo loop to gif, save live photo as gif",
+  "title": "How to Make a Live Photo a GIF on iPhone (3 Ways)",
   "description": "Convert a Live Photo to a GIF on iPhone with the Make GIF shortcut, or save it as a video first for full control over trim, crop, frame rate and loop count.",
   "h1": "How to turn a Live Photo into a GIF on iPhone",
   "eyebrow": "Live Photos",
   "card_title": "Live Photo to GIF",
   "card_summary": "Three ways to turn the 3 seconds around a photo into a real GIF file.",
-  "quick_answer": "Quickest: add the free Make GIF shortcut from the Shortcuts Gallery and run it on the Live Photo. For control over the result, open the Live Photo in Photos, tap Share and choose Save as Video, then open that video in Make Video to GIF to trim, crop, set the frame rate and loop, and export the GIF.",
+  "quick_answer": "To make a Live Photo a GIF, the quickest way is the free Make GIF shortcut from the Shortcuts Gallery: run it on the Live Photo. For control over the result, open the Live Photo in Photos, tap Share and choose Save as Video, then open that video in Make Video to GIF to trim, crop, set the frame rate and loop, and export the GIF.",
   "intro": [
     "A Live Photo records about 1.5 seconds before and after the shot, which is often a better GIF than the photo itself: a laugh, a jump, a dog shaking off water.",
     "Photos' own Loop and Bounce effects make it play like a GIF on your iPhone, but when you share it, other apps may receive a video or a still photo. To get a real GIF file you need one of the methods below."
@@ -95,10 +95,11 @@
     }
   ],
   "related": [
+    "create-a-gif-on-iphone",
     "make-a-gif-from-a-video-on-iphone",
     "save-a-gif-on-iphone",
     "gif-not-working-on-iphone"
   ],
   "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "updated": "2026-12-20"
 }

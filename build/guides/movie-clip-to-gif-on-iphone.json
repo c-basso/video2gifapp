@@ -1,0 +1,159 @@
+{
+  "priority": 13,
+  "keyword": "make a movie into a gif",
+  "keywords": "make a movie into a gif, movie to gif iphone, movie clip to gif, mov to gif iphone, imovie to gif, turn a movie into a gif, film clip to gif",
+  "title": "How to Make a Movie into a GIF on iPhone (Clips, iMovie, .mov)",
+  "description": "Turn a movie clip, an iMovie project or a .mov file into a GIF on iPhone: what works, why streaming apps record a black screen, and how to keep the GIF small.",
+  "h1": "How to make a movie into a GIF on iPhone",
+  "eyebrow": "Movie to GIF",
+  "card_title": "Make a movie into a GIF",
+  "card_summary": "Movie clips, iMovie projects and .mov files to GIF, and why streaming apps record black.",
+  "quick_answer": "Get the movie into Photos or Files as a normal video first: export an iMovie project with Share > Save Video, AirDrop a .mov from your Mac, or use a clip you filmed or downloaded. Then open it in Make Video to GIF, trim it to a few seconds, crop, set the frame rate and tap Convert to GIF. Films in Netflix, Apple TV and other streaming apps are copy-protected, so a screen recording of them comes out black.",
+  "intro": [
+    "“Movie” can mean a film you are watching, a project you edited in iMovie, or simply a .mov video file. All three can become a GIF on iPhone, as long as you can get a playable copy of the moment into Photos or Files.",
+    "Here is what works for each, what does not, and how to turn a long movie into a short, small GIF."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/3.webp",
+    "alt": "Trim screen in Make Video to GIF with pink handles on a frame strip and an 8-second selection",
+    "caption": "Trim a long movie down to the few seconds that matter.",
+    "hide_in_article": true
+  },
+  "sections": [
+    {
+      "id": "what-works",
+      "heading": "What you can turn into a GIF",
+      "paragraphs": [
+        "The rule is simple: if the movie plays in Photos or Files, it can become a GIF."
+      ],
+      "table": {
+        "head": [
+          "Source",
+          "Works?",
+          "How to get it ready"
+        ],
+        "rows": [
+          [
+            "Video you filmed",
+            "Yes",
+            "It is already in Photos"
+          ],
+          [
+            "iMovie project",
+            "Yes",
+            "In iMovie, tap Share > Save Video; it lands in Photos"
+          ],
+          [
+            ".mov or .mp4 file from a Mac or PC",
+            "Yes",
+            "AirDrop it, or copy it to Files via iCloud Drive"
+          ],
+          [
+            "Clip a friend sent you",
+            "Yes",
+            "Save it from Messages, Mail or WhatsApp to Photos"
+          ],
+          [
+            "Trailer on YouTube",
+            "Yes",
+            "Screen record the moment in the YouTube app"
+          ],
+          [
+            "Film in Netflix, Apple TV, Disney+, Prime Video",
+            "No",
+            "Copy-protected: screen recordings come out black"
+          ],
+          [
+            "Movie bought in the Apple TV app",
+            "No",
+            "Plays only inside the TV app"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "streaming-black-screen",
+      "heading": "Why a screen recording of a film is black",
+      "paragraphs": [
+        "Streaming apps and purchased movies use copy protection. iOS respects it: while protected video is playing, Screen Recording captures the interface and sometimes the sound, but the picture is black. There is nothing to fix in the GIF settings.",
+        "For a well-known scene, look for the official trailer or clip the studio posted on YouTube and record that instead, or use a GIF that already exists on GIPHY."
+      ]
+    },
+    {
+      "id": "long-movie",
+      "heading": "From a long movie to a short GIF",
+      "paragraphs": [
+        "A GIF stores every frame in full, so even ten seconds of a film can turn into tens of megabytes. Keep only the moment: 2–5 seconds for a reaction, a line of dialogue or a reveal.",
+        "Films are wide. If the GIF is for a chat, crop to square or portrait around the faces; if it is for a desktop page, keep it wide but scale it down. Most movie scenes look smooth at 12–15 FPS, and fast action at 20 FPS."
+      ]
+    },
+    {
+      "id": "subtitles",
+      "heading": "Subtitles and captions",
+      "paragraphs": [
+        "Subtitles burned into the video stay in the GIF. Make Video to GIF does not add text, so if you want a caption on top, add it to the video first (iMovie can add titles) and then convert, or choose a GIF app with a text tool."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: movie clip to GIF in Make Video to GIF",
+    "intro": "Once the movie is in Photos or Files.",
+    "total_time": "PT2M",
+    "items": [
+      {
+        "name": "Open the movie",
+        "text": "Pick it in Make Video to GIF, or in Photos or Files tap Share and choose Make Video to GIF."
+      },
+      {
+        "name": "Trim to the scene",
+        "text": "Tap Edit Video and drag the handles on the frame strip to keep only a few seconds, then tap Save."
+      },
+      {
+        "name": "Crop and set FPS",
+        "text": "In GIF settings pick an aspect preset and 12–15 FPS, and check the estimated file size."
+      },
+      {
+        "name": "Convert to GIF",
+        "text": "Tap Convert to GIF. Long or large clips take a little longer; you can cancel and trim harder."
+      },
+      {
+        "name": "Share or save",
+        "text": "Send it from the share sheet, or save it to Photos or Files."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "Trim first, then crop, then lower the frame rate: that order keeps the most quality for the smallest file.",
+      "Dark film scenes band more in a GIF; brighter moments convert better.",
+      "Letterbox bars are wasted pixels; crop them off.",
+      "Only share GIFs of films you have the right to share."
+    ]
+  },
+  "faq": [
+    {
+      "question": "How do I make a movie into a GIF?",
+      "answer": "Get the movie into Photos or Files as a video, open it in a video to GIF app, trim it to a few seconds, crop, set the frame rate and convert. On iPhone, the Video to GIF shortcut does a basic version for free."
+    },
+    {
+      "question": "Can I make a GIF from Netflix?",
+      "answer": "Not on iPhone: Netflix and other streaming apps are copy-protected, so screen recordings show a black picture. Use an official trailer or clip instead."
+    },
+    {
+      "question": "Can I turn an iMovie project into a GIF?",
+      "answer": "Yes. In iMovie tap Share > Save Video to export it to Photos, then convert that video to a GIF."
+    },
+    {
+      "question": "How do I convert a .mov file to a GIF on iPhone?",
+      "answer": "Save the .mov to Photos or Files (AirDrop works), then open it in Make Video to GIF or run the Video to GIF shortcut on it."
+    }
+  ],
+  "related": [
+    "youtube-to-gif-on-iphone",
+    "make-a-gif-from-a-video-on-iphone",
+    "reduce-gif-file-size-on-iphone"
+  ],
+  "published": "2026-12-20",
+  "updated": "2026-12-20"
+}

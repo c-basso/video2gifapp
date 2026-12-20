@@ -1,0 +1,165 @@
+{
+  "priority": 10,
+  "keyword": "create gif iphone",
+  "keywords": "create gif iphone, how to create a gif on iphone, how to create animated gif on iphone, make a gif on iphone, gif from photos iphone, make gif from pictures iphone, create gif from video iphone, iphone gif maker",
+  "title": "How to Create a GIF on iPhone: From Video, Photos or Live Photos",
+  "description": "Create an animated GIF on iPhone from a video, a set of photos, a Live Photo or a screen recording. Free built-in ways with Shortcuts, and when an app is worth it.",
+  "h1": "How to create a GIF on iPhone",
+  "eyebrow": "Create",
+  "card_title": "Create a GIF on iPhone",
+  "card_summary": "From a video, a set of photos, a Live Photo or a screen recording: which way to use for each.",
+  "quick_answer": "iPhone can create a GIF from almost anything, but not from the Photos app itself. From a video or screen recording, use the free Video to GIF shortcut or an app like Make Video to GIF. From a Live Photo, use the Make GIF shortcut. From several photos, build a two-action shortcut: Select Photos, then Make GIF. The finished GIF is saved to Photos under Animated.",
+  "intro": [
+    "There is no Create GIF button in Photos, so the way to create an animated GIF on iPhone depends on what you start from: a video, a handful of photos, a Live Photo or a screen recording.",
+    "Here is the quickest free route for each, and when a dedicated GIF app makes the result better."
+  ],
+  "screenshot": {
+    "src": "/img/screenshots/2.webp",
+    "alt": "Make Video to GIF with a video preview, GIF settings and a Convert to GIF button",
+    "caption": "From a video, the GIF settings decide how smooth and how big the GIF is.",
+    "hide_in_article": true
+  },
+  "sections": [
+    {
+      "id": "which-way",
+      "heading": "Pick the way by what you start from",
+      "paragraphs": [
+        "All of these create the GIF on the iPhone, without uploading anything:"
+      ],
+      "table": {
+        "head": [
+          "Starting from",
+          "Free way",
+          "With an app"
+        ],
+        "rows": [
+          [
+            "A video",
+            "Video to GIF shortcut (Shortcuts Gallery)",
+            "Make Video to GIF: trim, crop, FPS, loop, size estimate"
+          ],
+          [
+            "A Live Photo",
+            "Make GIF shortcut (Shortcuts Gallery)",
+            "Save as Video in Photos, then convert the video"
+          ],
+          [
+            "Several photos",
+            "Your own shortcut: Select Photos > Make GIF",
+            "A photo slideshow GIF app"
+          ],
+          [
+            "A screen recording",
+            "Video to GIF shortcut",
+            "Make Video to GIF, cropped to the part of the screen that matters"
+          ],
+          [
+            "The camera, right now",
+            "Record a short video first",
+            "Then convert it like any video"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "from-video",
+      "heading": "Create a GIF from a video",
+      "paragraphs": [
+        "A video gives the smoothest GIF, because you choose exactly which seconds and how many frames per second to keep. For a quick loop, add the Video to GIF shortcut from the Gallery in the Shortcuts app, run it, pick the video, trim it and tap Save.",
+        "When the GIF has to fit an upload limit or only part of the frame matters, open the video in Make Video to GIF instead: trim it on the frame strip, crop with an aspect preset, set FPS and loop count, check the estimated size and tap Convert to GIF. The full walkthrough is in the guide to turning a video into a GIF on iPhone."
+      ]
+    },
+    {
+      "id": "from-photos",
+      "heading": "Create a GIF from photos",
+      "paragraphs": [
+        "To turn several still photos into an animated GIF, such as a before-and-after or a short stop-motion, build a small shortcut once and reuse it:"
+      ],
+      "list": [
+        "Open the Shortcuts app and tap + to create a new shortcut.",
+        "Add the Select Photos action and turn on Select Multiple.",
+        "Add the Make GIF action. Set Seconds per Photo (0.2–0.5 works for stop-motion, 1 or more for a slideshow) and keep Loop Forever on.",
+        "Add the Save to Photo Album action.",
+        "Run the shortcut, pick the photos in order and the GIF appears in Photos."
+      ],
+      "ordered": true,
+      "note": "Photos are large, so crop or resize them first if the GIF is for a chat or an upload with a size limit."
+    },
+    {
+      "id": "from-live-photo",
+      "heading": "Create a GIF from a Live Photo",
+      "paragraphs": [
+        "Every Live Photo already holds about three seconds of motion. Run the Make GIF shortcut from the Shortcuts Gallery on it, or tap Share > Save as Video in Photos and convert that video when you want to trim, crop or change the frame rate. Loop and Bounce effects in Photos only change how the Live Photo plays; they do not create a GIF file."
+      ]
+    },
+    {
+      "id": "from-screen",
+      "heading": "Create a GIF from a screen recording",
+      "paragraphs": [
+        "Start a screen recording from Control Center, show the steps, then stop it. The recording is an ordinary video in Photos, so convert it the same way. Crop off the status bar and drop the frame rate to 8–12 FPS: interfaces stay sharp and the file stays small."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Step by step: create a GIF from a video in Make Video to GIF",
+    "intro": "About a minute for a short clip.",
+    "total_time": "PT1M",
+    "items": [
+      {
+        "name": "Pick the video",
+        "text": "Open Make Video to GIF and choose a video, screen recording or Live Photo saved as video."
+      },
+      {
+        "name": "Trim",
+        "text": "Tap Edit Video, drag the handles to keep only the moment and tap Save."
+      },
+      {
+        "name": "Adjust GIF settings",
+        "text": "Crop, set frames per second, loop count and encoder, and watch the estimated file size."
+      },
+      {
+        "name": "Convert to GIF",
+        "text": "Tap Convert to GIF and wait for the progress ring to finish."
+      },
+      {
+        "name": "Share or save",
+        "text": "Send the GIF from the share sheet or save it to Photos or Files."
+      }
+    ]
+  },
+  "tips": {
+    "heading": "Tips",
+    "items": [
+      "Short is better: 2–5 seconds for a reaction, a little more for a how-to.",
+      "If you are filming something to turn into a GIF, hold the phone steady; camera shake makes GIFs big.",
+      "Name the shortcuts you build clearly, so you can run them from the share sheet later.",
+      "Check the GIF in the Animated album before sending to make sure it moves."
+    ]
+  },
+  "faq": [
+    {
+      "question": "How do I create an animated GIF on iPhone?",
+      "answer": "Start from a video, Live Photo or several photos. Use the Video to GIF or Make GIF shortcut from the Shortcuts Gallery, or a GIF app for trim, crop and frame rate control. The GIF is saved to Photos."
+    },
+    {
+      "question": "Can the Photos app create a GIF?",
+      "answer": "No. Photos plays GIFs and has Loop and Bounce effects for Live Photos, but it cannot export a GIF. Use Shortcuts or an app."
+    },
+    {
+      "question": "Can I make a GIF from pictures on iPhone?",
+      "answer": "Yes. Build a shortcut with Select Photos (Select Multiple on), Make GIF and Save to Photo Album, then run it and pick the pictures in order."
+    },
+    {
+      "question": "Do I need to pay to create a GIF on iPhone?",
+      "answer": "No. The Shortcuts app is free and built in. Apps add control over size and quality; Make Video to GIF is a free download with optional in-app purchases."
+    }
+  ],
+  "related": [
+    "make-a-gif-from-a-video-on-iphone",
+    "live-photo-to-gif-on-iphone",
+    "screen-recording-to-gif-on-iphone",
+    "best-gif-maker-apps-for-iphone"
+  ],
+  "published": "2026-12-20",
+  "updated": "2026-12-20"
+}

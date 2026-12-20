@@ -1304,6 +1304,33 @@ html:not(.js) .player figcaption {
   color: var(--plum-2);
 }
 
+/* Image grid inside a guide section (e.g. FPS test GIFs): `figures` in build/guides/*.json */
+.guide-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.guide-gallery-item {
+  margin: 0;
+  padding: 14px;
+  background: var(--checker), var(--paper);
+  border: 2px solid var(--plum);
+}
+
+.guide-gallery-item img {
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
+
+.guide-gallery-item figcaption {
+  margin-top: 10px;
+  font-size: 15px;
+  color: var(--plum-2);
+}
+
 .guide-callout {
   margin-top: 28px;
   padding: 18px 22px;

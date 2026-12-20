@@ -1,6 +1,6 @@
 # Make Video to GIF
 
-> Turn any video into a GIF on iPhone: trim the moment, crop, set FPS and loop count, check the file size, then export on device. Free app, no upload.
+> Video to GIF app for iPhone: turn any video into a GIF, trim the moment, crop, set FPS and loop count, check the file size, then export on device. Free, no upload.
 
 ## Entity snapshot
 - Name: Make Video to GIF
@@ -22,7 +22,7 @@
 - Price: free download with optional in-app purchases (Video to GIF Converter subscription with a free trial)
 - On the App Store since April 2026
 - Public website: https://video2gifapp.com/
-- Last website build date: 2026-12-16
+- Last website build date: 2026-12-20
 
 ## Main sections
 - [Home](https://video2gifapp.com/): Product overview, how it works, FAQ, and App Store link
@@ -33,16 +33,19 @@
 
 ## How-to guides (English)
 - [All guides](https://video2gifapp.com/guides/)
-- [How to make a GIF from a video on iPhone](https://video2gifapp.com/guides/make-a-gif-from-a-video-on-iphone/): Turn any iPhone video into a GIF: the free Video to GIF shortcut for a quick loop, or an app to trim, crop, set FPS and loop and see the size before export.
+- [How to make a GIF from a video on iPhone](https://video2gifapp.com/guides/make-a-gif-from-a-video-on-iphone/): How to make a video a GIF on iPhone: the free Video to GIF shortcut, or an app to trim, crop, set FPS and loop count and see the file size before export.
 - [How to make a GIF smaller on iPhone](https://video2gifapp.com/guides/reduce-gif-file-size-on-iphone/): Make a GIF smaller on iPhone: trim seconds, crop, lower the frame rate and pick the right encoder. Which setting saves the most, with real numbers to aim for.
 - [GIF size limits for Discord, GitHub, WhatsApp and email](https://video2gifapp.com/guides/gif-size-limits-by-platform/): Maximum GIF sizes and lengths for Discord (20 MB free), GitHub (10 MB), WhatsApp (6 s video to GIF), Discord emoji and email, plus how to fit a GIF under each.
 - [GIFs not working on iPhone: how to fix frozen GIFs](https://video2gifapp.com/guides/gif-not-working-on-iphone/): GIFs frozen, not moving or not loading on iPhone? Check Reduce Motion, #images in Messages, the Animated album, iCloud and whether the file is a real GIF.
 - [The best GIF maker apps for iPhone, compared honestly](https://video2gifapp.com/guides/best-gif-maker-apps-for-iphone/): Looking for the best GIF app for iPhone? Shortcuts, GIPHY and a dedicated GIF maker compared on trim, crop, FPS, file size and price, and which to pick.
 - [How to turn a Live Photo into a GIF on iPhone](https://video2gifapp.com/guides/live-photo-to-gif-on-iphone/): Convert a Live Photo to a GIF on iPhone with the Make GIF shortcut, or save it as a video first for full control over trim, crop, frame rate and loop count.
 - [How to turn an iPhone screen recording into a GIF](https://video2gifapp.com/guides/screen-recording-to-gif-on-iphone/): Turn an iPhone screen recording into a sharp, small GIF for a bug report, GitHub README, Slack or a product demo. Record, trim, crop the status bar, set FPS.
+- [GIF FPS: what frame rates a GIF can really play](https://video2gifapp.com/guides/best-fps-for-a-gif/): Why a 60fps GIF is not possible, the frame rates a GIF really plays (50, 33, 25, 20, 10), the best FPS per clip type, and test GIFs with a frame counter.
 - [How to send a video as a GIF on WhatsApp from iPhone](https://video2gifapp.com/guides/send-a-video-as-a-gif-on-whatsapp/): WhatsApp turns videos of 6 seconds or less into GIFs. How to use the built-in GIF switch on iPhone, and what to do for longer clips or more control over it.
-- [How to save a GIF on iPhone and keep it animated](https://video2gifapp.com/guides/save-a-gif-on-iphone/): Save GIFs on iPhone from Safari, Messages and other apps so they stay animated: where they land in Photos, why some save as stills, and how to keep the file.
+- [How to create a GIF on iPhone](https://video2gifapp.com/guides/create-a-gif-on-iphone/): Create an animated GIF on iPhone from a video, a set of photos, a Live Photo or a screen recording. Free built-in ways with Shortcuts, and when an app is worth it.
+- [How to save GIFs on iPhone](https://video2gifapp.com/guides/save-a-gif-on-iphone/): How do you save GIFs on an iPhone? Touch and hold, then Save to Photos. Where to tap in Safari, Google, Messages, GIPHY and X, and why some GIFs save as videos.
 - [Video to GIF shortcut not working: fixes and alternatives](https://video2gifapp.com/guides/video-to-gif-shortcut-not-working/): “The input was not a video that can be edited” or no GIF at all? Fix the Video to GIF shortcut: photo access, iCloud download, clip length, large data.
+- [How to make a movie into a GIF on iPhone](https://video2gifapp.com/guides/movie-clip-to-gif-on-iphone/): Turn a movie clip, an iMovie project or a .mov file into a GIF on iPhone: what works, why streaming apps record a black screen, and how to keep the GIF small.
 - [How to turn a TikTok video into a GIF on iPhone](https://video2gifapp.com/guides/tiktok-video-to-gif-on-iphone/): Make a GIF from a TikTok on iPhone: save the video, trim the best seconds, crop away the watermark area, set FPS and export a GIF you can send anywhere.
 - [How to make a GIF from a YouTube video on iPhone](https://video2gifapp.com/guides/youtube-to-gif-on-iphone/): Make a GIF from a YouTube video on iPhone: record the moment with Screen Recording, trim and crop it, set FPS and export a small GIF. Mind what you share.
 - [How to send a GIF on Telegram from iPhone](https://video2gifapp.com/guides/send-a-gif-on-telegram-from-iphone/): Send your own GIF on Telegram from iPhone so it loops in the chat: why Telegram turns GIFs into silent MP4s, how to send it from Photos and save it to GIFs.
@@ -59,6 +62,12 @@ For a quick GIF with no app, add the free Video to GIF shortcut from the Gallery
 3. Adjust GIF settings: Open GIF settings to crop, set frames per second, loop count and encoder. Watch the estimated file size below the Convert button.
 4. Convert to GIF: Tap Convert to GIF. A progress ring shows how far the export is, and you can cancel a long export.
 5. Share or save: Send the GIF from the share sheet to Messages, Mail, AirDrop or another app, or save it to Photos.
+
+Q: How do I make a video a GIF on iPhone without an app?
+A: Add the free Video to GIF shortcut from the Gallery in the Shortcuts app, run it, pick the video, trim it and tap Save. The GIF is saved to Photos.
+
+Q: Can I save a video as a GIF on iPhone?
+A: Not directly from Photos. Convert the video with the Video to GIF shortcut or an app, then save the GIF to Photos or Files.
 
 Q: Can the Photos app save a video as a GIF?
 A: No. Photos can play GIFs and turn Live Photos into Loop or Bounce effects, but it has no export to GIF for videos. Use the Video to GIF shortcut or an app.
@@ -106,12 +115,6 @@ A: Probably full resolution and a high frame rate on busy footage. Crop the fram
 
 Q: Is 30 FPS good for a GIF?
 A: It works, but GIF can store 33.3 FPS, not exactly 30, and the file is about three times bigger than at 10 FPS. Use it only for fast motion.
-
-Q: What is the maximum frame rate of a GIF?
-A: 50 FPS (a 2-hundredths-of-a-second delay). Shorter delays are usually slowed down by browsers.
-
-Q: Why does my GIF play slower than the video?
-A: Frame delays were rounded to hundredths of a second, or a delay below 2 cs was clamped by the viewer. Use 10, 12.5, 20 or 25 FPS.
 
 ### GIF size limits for Discord, GitHub, WhatsApp and email
 URL: https://video2gifapp.com/guides/gif-size-limits-by-platform/
@@ -183,7 +186,7 @@ A: Some converters do, especially websites. Shortcuts and Make Video to GIF make
 ### How to turn a Live Photo into a GIF on iPhone
 URL: https://video2gifapp.com/guides/live-photo-to-gif-on-iphone/
 
-Quickest: add the free Make GIF shortcut from the Shortcuts Gallery and run it on the Live Photo. For control over the result, open the Live Photo in Photos, tap Share and choose Save as Video, then open that video in Make Video to GIF to trim, crop, set the frame rate and loop, and export the GIF.
+To make a Live Photo a GIF, the quickest way is the free Make GIF shortcut from the Shortcuts Gallery: run it on the Live Photo. For control over the result, open the Live Photo in Photos, tap Share and choose Save as Video, then open that video in Make Video to GIF to trim, crop, set the frame rate and loop, and export the GIF.
 
 1. Open the Live Photo: Find it in Photos (Albums > Media Types > Live Photos lists them all).
 2. Save as Video: Tap Share and choose Save as Video.
@@ -220,6 +223,32 @@ A: GIF has 256 colors per frame and resizing softens text. Crop instead of scali
 Q: Can I record the screen with sound for a GIF?
 A: GIFs have no sound, so turn the microphone off; the recording's audio is dropped anyway.
 
+### GIF FPS: what frame rates a GIF can really play
+URL: https://video2gifapp.com/guides/best-fps-for-a-gif/
+
+A GIF cannot play at 60 or 120 fps. Each GIF frame stores a delay in hundredths of a second, so the possible rates are 100 divided by a whole number: 50, 33.3, 25, 20, 16.7, 12.5 and 10 fps. Browsers slow delays of 0 or 1 hundredth down to a tenth of a second, so 50 fps is the practical maximum. For most GIFs, 10–20 fps is the best balance of smoothness and file size.
+
+1. Pick the video: Open Make Video to GIF and choose the clip, or share it from Photos into the app.
+2. Trim first: Tap Edit Video and keep only the seconds you need. Fewer seconds leave room for a higher frame rate.
+3. Set frames per second: Open GIF settings and choose the frame rate for the content, using the table above as a starting point.
+4. Check the size: Watch the estimated file size. If it is too big, lower the FPS one step or crop tighter.
+5. Convert and test: Tap Convert to GIF and send it where it will be shown, to see how that app plays it.
+
+Q: Can a GIF be 60fps?
+A: No. GIF frame delays are whole hundredths of a second, so the closest rates are 50 fps (2 cs) and 100 fps (1 cs), and browsers play 1 cs frames at 10 cs. In practice a GIF tops out at 50 fps.
+
+Q: What is the best FPS for a GIF?
+A: 10–15 fps for reactions and screen recordings, 15–20 fps for people and pets moving, and 20–25 fps for sports or games. Higher rates make the file much bigger.
+
+Q: Why does my high-FPS GIF play slowly?
+A: Its frames have a delay of 0 or 1 hundredth of a second, which browsers and many apps replace with 10 hundredths. Export it again at 50 fps or lower.
+
+Q: What is an FPS counter GIF?
+A: A test GIF that shows its frame number on every frame, so you can see the real frame rate and whether an app plays it at the intended speed. The ones on this page run at 10, 20, 25, 33.3 and 50 fps.
+
+Q: Why are GIF frame rates odd numbers like 33.3 or 16.7?
+A: Because the GIF format stores delays in hundredths of a second: 3 cs is 33.3 fps and 6 cs is 16.7 fps. Round numbers such as 30 or 24 fps cannot be stored exactly.
+
 ### How to send a video as a GIF on WhatsApp from iPhone
 URL: https://video2gifapp.com/guides/send-a-video-as-a-gif-on-whatsapp/
 
@@ -240,24 +269,56 @@ A: Not with the built-in switch. Make the GIF in another app first, then share i
 Q: Will the other person see it move?
 A: Yes. WhatsApp plays GIFs on iPhone and Android as looping animations.
 
-### How to save a GIF on iPhone and keep it animated
+### How to create a GIF on iPhone
+URL: https://video2gifapp.com/guides/create-a-gif-on-iphone/
+
+iPhone can create a GIF from almost anything, but not from the Photos app itself. From a video or screen recording, use the free Video to GIF shortcut or an app like Make Video to GIF. From a Live Photo, use the Make GIF shortcut. From several photos, build a two-action shortcut: Select Photos, then Make GIF. The finished GIF is saved to Photos under Animated.
+
+1. Pick the video: Open Make Video to GIF and choose a video, screen recording or Live Photo saved as video.
+2. Trim: Tap Edit Video, drag the handles to keep only the moment and tap Save.
+3. Adjust GIF settings: Crop, set frames per second, loop count and encoder, and watch the estimated file size.
+4. Convert to GIF: Tap Convert to GIF and wait for the progress ring to finish.
+5. Share or save: Send the GIF from the share sheet or save it to Photos or Files.
+
+Q: How do I create an animated GIF on iPhone?
+A: Start from a video, Live Photo or several photos. Use the Video to GIF or Make GIF shortcut from the Shortcuts Gallery, or a GIF app for trim, crop and frame rate control. The GIF is saved to Photos.
+
+Q: Can the Photos app create a GIF?
+A: No. Photos plays GIFs and has Loop and Bounce effects for Live Photos, but it cannot export a GIF. Use Shortcuts or an app.
+
+Q: Can I make a GIF from pictures on iPhone?
+A: Yes. Build a shortcut with Select Photos (Select Multiple on), Make GIF and Save to Photo Album, then run it and pick the pictures in order.
+
+Q: Do I need to pay to create a GIF on iPhone?
+A: No. The Shortcuts app is free and built in. Apps add control over size and quality; Make Video to GIF is a free download with optional in-app purchases.
+
+### How to save GIFs on iPhone
 URL: https://video2gifapp.com/guides/save-a-gif-on-iphone/
 
-Touch and hold the GIF and choose Save to Photos (Safari) or Save (Messages). Saved GIFs appear in Photos under Albums > Media Types > Animated and play when opened. To keep the original file for Discord, Slack or a computer, use Share > Save to Files instead. If an app only saves a still frame, it is not giving you a GIF file.
+To save a GIF on an iPhone, touch and hold the GIF and tap Save to Photos (Safari, Google) or Save (Messages). It lands in Photos under Albums > Media Types > Animated and plays when you open it. To keep the original .gif file, use Share > Save to Files. Apps such as X, WhatsApp, Telegram and Reddit store GIFs as short videos, so they save as videos, not GIFs.
 
 1. Open Photos: Go to Albums and scroll to Media Types.
 2. Open Animated: Animated GIFs you saved are listed here.
 3. Open the GIF: Tap it; it should play full screen.
 4. If it is missing, convert: If it saved as a video, open the video in Make Video to GIF and export a real GIF.
 
+Q: How do you save GIFs on an iPhone?
+A: Touch and hold the GIF and tap Save to Photos (Safari, Google) or Save (Messages). The GIF appears in Photos under Albums > Media Types > Animated. Use Share > Save to Files to keep the original file.
+
 Q: Where are GIFs saved on iPhone?
 A: In Photos, under Albums > Media Types > Animated, and in Recents. If you used Save to Files, in the folder you picked in the Files app.
 
 Q: Why did my GIF save as a still picture?
-A: The app shared a single frame or the page served a video instead of a GIF. Save the video and convert it to a GIF.
+A: You saved a thumbnail, or the app shared a single frame. Open the GIF full size and save it again, or save the source video and convert it to a GIF.
+
+Q: Why did my GIF save as a video?
+A: X, WhatsApp, Telegram, Reddit and many other apps store GIFs as short MP4 videos. Open the video in a video to GIF app to get a real GIF file.
 
 Q: Can I save GIFs from #images in Messages?
 A: Yes. Send or open the GIF in the conversation, touch and hold it and choose Save.
+
+Q: Can I save a GIF from Facebook or Instagram?
+A: Usually not as a GIF: these apps show GIFs as videos or stickers without a save option. Open the post in Safari and try holding the image, or record the screen and convert the recording to a GIF.
 
 ### Video to GIF shortcut not working: fixes and alternatives
 URL: https://video2gifapp.com/guides/video-to-gif-shortcut-not-working/
@@ -281,6 +342,29 @@ A: It keeps the full resolution and frame rate. Trim the clip shorter or use an 
 
 Q: Is there a better free alternative?
 A: The Make GIF shortcut handles Live Photos and bursts. For videos with size control, use a dedicated GIF app.
+
+### How to make a movie into a GIF on iPhone
+URL: https://video2gifapp.com/guides/movie-clip-to-gif-on-iphone/
+
+Get the movie into Photos or Files as a normal video first: export an iMovie project with Share > Save Video, AirDrop a .mov from your Mac, or use a clip you filmed or downloaded. Then open it in Make Video to GIF, trim it to a few seconds, crop, set the frame rate and tap Convert to GIF. Films in Netflix, Apple TV and other streaming apps are copy-protected, so a screen recording of them comes out black.
+
+1. Open the movie: Pick it in Make Video to GIF, or in Photos or Files tap Share and choose Make Video to GIF.
+2. Trim to the scene: Tap Edit Video and drag the handles on the frame strip to keep only a few seconds, then tap Save.
+3. Crop and set FPS: In GIF settings pick an aspect preset and 12–15 FPS, and check the estimated file size.
+4. Convert to GIF: Tap Convert to GIF. Long or large clips take a little longer; you can cancel and trim harder.
+5. Share or save: Send it from the share sheet, or save it to Photos or Files.
+
+Q: How do I make a movie into a GIF?
+A: Get the movie into Photos or Files as a video, open it in a video to GIF app, trim it to a few seconds, crop, set the frame rate and convert. On iPhone, the Video to GIF shortcut does a basic version for free.
+
+Q: Can I make a GIF from Netflix?
+A: Not on iPhone: Netflix and other streaming apps are copy-protected, so screen recordings show a black picture. Use an official trailer or clip instead.
+
+Q: Can I turn an iMovie project into a GIF?
+A: Yes. In iMovie tap Share > Save Video to export it to Photos, then convert that video to a GIF.
+
+Q: How do I convert a .mov file to a GIF on iPhone?
+A: Save the .mov to Photos or Files (AirDrop works), then open it in Make Video to GIF or run the Video to GIF shortcut on it.
 
 ### How to turn a TikTok video into a GIF on iPhone
 URL: https://video2gifapp.com/guides/tiktok-video-to-gif-on-iphone/
@@ -343,8 +427,8 @@ Q: How do I save a GIF on Telegram?
 A: Long-press the GIF in the chat and tap Save. It appears in the GIFs tab of the sticker panel.
 
 ## LLM-ready Q&A facts
-### How do I make a GIF from a video on iPhone?
-Open Make Video to GIF, pick the video, trim it to the seconds you want, set FPS, crop and loop count in GIF settings, and tap Convert to GIF. Then share the file or save it to Photos. Without an app, the free Video to GIF shortcut in the Shortcuts app does a basic version.
+### How do I convert a video to a GIF in Make Video to GIF?
+Pick the video, trim it to the seconds you want, set FPS, crop and loop count in GIF settings, and tap Convert to GIF. Then share the file or save it to Photos. The guide below also covers the free Video to GIF shortcut.
 
 ### Is my video uploaded anywhere?
 No upload is needed. The GIF is encoded on your iPhone and the finished file goes to the iOS share sheet. Online converters, by contrast, upload the video to their server.
@@ -378,4 +462,4 @@ The download is free with optional in-app purchases, including a subscription wi
 - Privacy: https://video2gifapp.com/privacy.html
 - Terms: https://video2gifapp.com/terms.html
 
-Last updated: 2026-12-16
+Last updated: 2026-12-20

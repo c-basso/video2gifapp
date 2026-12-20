@@ -7,3 +7,5 @@ gsc/
 # Google Indexing API daily rotation progress (website-deploy index:google)
 .index-google-state.json
 .index-google-state.json.tmp
+# SEO research and content plans — never commit
+seo/

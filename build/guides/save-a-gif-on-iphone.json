@@ -1,17 +1,17 @@
 {
   "priority": 11,
-  "keyword": "how to save a gif on iphone",
-  "keywords": "how to save a gif on iphone, save gif to camera roll, save gif from safari iphone, save gif from messages, where are gifs saved iphone, animated album iphone, how to save gifs on iphone, save gif to photos iphone",
-  "title": "How to Save a GIF on iPhone So It Stays Animated (2026)",
-  "description": "Save GIFs on iPhone from Safari, Messages and other apps so they stay animated: where they land in Photos, why some save as stills, and how to keep the file.",
-  "h1": "How to save a GIF on iPhone and keep it animated",
+  "keyword": "how to save gifs on iphone",
+  "keywords": "how to save gifs on iphone, how do you save gifs on an iphone, how to save a gif on iphone, save gif to photos iphone, save gif to camera roll, save gif from safari iphone, save gif from google iphone, save gif from messages, save gif from giphy, where are gifs saved iphone, animated album iphone",
+  "title": "How to Save GIFs on iPhone: Safari, Google, Messages, GIPHY",
+  "description": "How do you save GIFs on an iPhone? Touch and hold, then Save to Photos. Where to tap in Safari, Google, Messages, GIPHY and X, and why some GIFs save as videos.",
+  "h1": "How to save GIFs on iPhone",
   "eyebrow": "Save",
-  "card_title": "Save a GIF on iPhone",
-  "card_summary": "Save GIFs from Safari, Messages and apps without losing the animation.",
-  "quick_answer": "Touch and hold the GIF and choose Save to Photos (Safari) or Save (Messages). Saved GIFs appear in Photos under Albums > Media Types > Animated and play when opened. To keep the original file for Discord, Slack or a computer, use Share > Save to Files instead. If an app only saves a still frame, it is not giving you a GIF file.",
+  "card_title": "Save GIFs on iPhone",
+  "card_summary": "Where to tap in Safari, Google, Messages, GIPHY and other apps, and how to keep the animation.",
+  "quick_answer": "To save a GIF on an iPhone, touch and hold the GIF and tap Save to Photos (Safari, Google) or Save (Messages). It lands in Photos under Albums > Media Types > Animated and plays when you open it. To keep the original .gif file, use Share > Save to Files. Apps such as X, WhatsApp, Telegram and Reddit store GIFs as short videos, so they save as videos, not GIFs.",
   "intro": [
-    "Saving a GIF on iPhone is a long-press away, but where you save it from decides whether you get the animated file or just its first frame.",
-    "Here is where each option puts the GIF and how to check you kept the animation."
+    "Saving a GIF on iPhone is a long-press away, but the app you save it from decides what you actually get: the animated .gif file, a still first frame, or a short video that only looked like a GIF.",
+    "Below is where to tap in the apps people save GIFs from most, where the GIF ends up, and what to do when it will not move."
   ],
   "screenshot": {
     "src": "/img/screenshots/4.webp",
@@ -21,55 +21,102 @@
   },
   "sections": [
     {
-      "heading": "Where to tap in each app",
+      "id": "where-to-tap",
+      "heading": "How to save GIFs on iPhone, app by app",
       "paragraphs": [
-        "The common places:"
+        "The short version for each place:"
       ],
       "table": {
         "head": [
           "Where",
           "How to save",
-          "Ends up in"
+          "What you get"
         ],
         "rows": [
           [
-            "Safari",
+            "Safari (any website)",
             "Touch and hold the GIF > Save to Photos",
-            "Photos, Animated album"
+            "Animated GIF in Photos"
+          ],
+          [
+            "Google Images, Google app",
+            "Tap the result to open it large, then touch and hold > Save to Photos",
+            "Animated GIF in Photos (holding the small thumbnail can save a still)"
           ],
           [
             "Messages",
             "Touch and hold the GIF > Save",
-            "Photos, Animated album"
+            "Animated GIF in Photos"
+          ],
+          [
+            "GIPHY website",
+            "Open the GIF's own page in Safari, touch and hold it > Save to Photos",
+            "Usually an animated GIF"
           ],
           [
             "Mail",
             "Touch and hold the attachment > Save Image",
-            "Photos"
+            "Animated GIF in Photos"
+          ],
+          [
+            "X (Twitter)",
+            "No save option for GIFs",
+            "X stores GIFs as short MP4 videos"
+          ],
+          [
+            "WhatsApp, Telegram",
+            "Open the GIF > Share > Save",
+            "Usually a short video, not a GIF"
+          ],
+          [
+            "Reddit",
+            "Open the post > ••• > Download",
+            "Often a video, depending on how it was uploaded"
           ],
           [
             "Any app with a share sheet",
             "Share > Save to Files",
-            "Files, as the original .gif"
-          ],
-          [
-            "Make Video to GIF",
-            "After export: Share > Save Image or Save to Files",
-            "Photos or Files"
+            "The original file, untouched"
           ]
         ]
-      }
+      },
+      "note": "Menu names change between app updates; the long-press menu is the place to look first."
     },
     {
+      "id": "safari-google",
+      "heading": "Save a GIF from Safari or Google Images",
+      "paragraphs": [
+        "In Safari, touch and hold the moving image until a menu appears, then tap Save to Photos. If the menu only offers Copy or opening a link, the GIF is inside a link: open the link first and hold the image on its own page.",
+        "In Google Images, open the result so it fills the screen before you hold it. The grid shows small previews, and saving a preview can give you a still or a tiny file. If the full-size image still does not animate, tap Visit and save it from the source site."
+      ]
+    },
+    {
+      "id": "messages",
+      "heading": "Save a GIF from Messages",
+      "paragraphs": [
+        "Touch and hold the GIF in the conversation and tap Save. This works for GIFs friends send you and for ones you sent from #images. To find every GIF in a chat, tap the contact's name at the top and scroll to Photos."
+      ]
+    },
+    {
+      "id": "video-gifs",
+      "heading": "Why X, WhatsApp, Telegram and Reddit save videos",
+      "paragraphs": [
+        "Many apps convert GIFs to short MP4 videos when they are uploaded, because video is much smaller than GIF. They still play like GIFs inside the app, but what you save is a video file. It plays in Photos, yet it will not behave as a GIF when you upload it somewhere that expects one.",
+        "To turn that video back into a real GIF, open it in Make Video to GIF, trim it and export a GIF. If the app has no save option at all, as on X, record the screen while the GIF plays and convert the recording."
+      ]
+    },
+    {
+      "id": "photos-or-files",
       "heading": "Photos or Files?",
       "paragraphs": [
         "Photos is convenient for sending GIFs again from your iPhone. Files keeps the original .gif untouched, which is better when you will upload it from a computer, attach it to GitHub or need the exact file size."
       ]
     },
     {
+      "id": "not-moving",
       "heading": "If the saved GIF does not move",
       "paragraphs": [
-        "Open it full screen; grid thumbnails can stay still. If it is not in the Animated album, the app saved a still image or a video. Some sites serve looping MP4 videos that only look like GIFs; for those, save the video and make a GIF from it."
+        "Open it full screen; grid thumbnails can stay still. If it is not in the Animated album, the app saved a still image or a video. A screenshot of a GIF is always a still image. For GIFs that freeze in Messages or Photos, see the guide on fixing GIFs not working on iPhone."
       ]
     }
   ],
@@ -99,30 +146,44 @@
   "tips": {
     "heading": "Tips",
     "items": [
-      "Screenshots of GIFs are always still images.",
+      "Hold the full-size image, not a thumbnail: previews are often stills or tiny copies.",
       "AirDrop sends the original file, so it keeps the animation between Apple devices.",
-      "Keep work GIFs in a Files folder so they don't get lost among photos."
+      "Keep work GIFs in a Files folder so they don't get lost among photos.",
+      "Saved a video instead of a GIF? Convert it in a minute rather than hunting for another copy."
     ]
   },
   "faq": [
+    {
+      "question": "How do you save GIFs on an iPhone?",
+      "answer": "Touch and hold the GIF and tap Save to Photos (Safari, Google) or Save (Messages). The GIF appears in Photos under Albums > Media Types > Animated. Use Share > Save to Files to keep the original file."
+    },
     {
       "question": "Where are GIFs saved on iPhone?",
       "answer": "In Photos, under Albums > Media Types > Animated, and in Recents. If you used Save to Files, in the folder you picked in the Files app."
     },
     {
       "question": "Why did my GIF save as a still picture?",
-      "answer": "The app shared a single frame or the page served a video instead of a GIF. Save the video and convert it to a GIF."
+      "answer": "You saved a thumbnail, or the app shared a single frame. Open the GIF full size and save it again, or save the source video and convert it to a GIF."
+    },
+    {
+      "question": "Why did my GIF save as a video?",
+      "answer": "X, WhatsApp, Telegram, Reddit and many other apps store GIFs as short MP4 videos. Open the video in a video to GIF app to get a real GIF file."
     },
     {
       "question": "Can I save GIFs from #images in Messages?",
       "answer": "Yes. Send or open the GIF in the conversation, touch and hold it and choose Save."
+    },
+    {
+      "question": "Can I save a GIF from Facebook or Instagram?",
+      "answer": "Usually not as a GIF: these apps show GIFs as videos or stickers without a save option. Open the post in Safari and try holding the image, or record the screen and convert the recording to a GIF."
     }
   ],
   "related": [
     "gif-not-working-on-iphone",
     "make-a-gif-from-a-video-on-iphone",
+    "send-a-video-as-a-gif-on-whatsapp",
     "live-photo-to-gif-on-iphone"
   ],
   "published": "2026-10-21",
-  "updated": "2026-10-21"
+  "updated": "2026-12-20"
 }

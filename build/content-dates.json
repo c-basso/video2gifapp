@@ -1,78 +1,93 @@
 {
   "pages": {
+    "guide:en:best-fps-for-a-gif": {
+      "hash": "f7dd83c8f2435434db75e4126307271eb12186aa",
+      "date": "2026-12-20",
+      "published": "2026-12-20"
+    },
     "guide:en:best-gif-maker-apps-for-iphone": {
-      "hash": "b608bb56ca8b4ff716d8e647b5bb9d9895ff82bd",
-      "date": "2026-12-16",
+      "hash": "4c4a37a23d7d333679ca1ab91f4347fccb7d0148",
+      "date": "2026-12-20",
       "published": "2026-10-21"
     },
+    "guide:en:create-a-gif-on-iphone": {
+      "hash": "2a592c61e295b2cfc30c498d83fac57fde2fec0e",
+      "date": "2026-12-20",
+      "published": "2026-12-20"
+    },
     "guide:en:gif-not-working-on-iphone": {
-      "hash": "93eba7759a795aac3e60eadba31cff4494ef0b55",
-      "date": "2026-12-16",
+      "hash": "dbd768565d4b7076f8e8492d20c0fde319632af7",
+      "date": "2026-12-20",
       "published": "2026-10-21"
     },
     "guide:en:gif-size-limits-by-platform": {
-      "hash": "e8ce139a9d6dfb160e61af3614a4bdc9f52ba008",
-      "date": "2026-12-16",
+      "hash": "d24c3de6c0f24b1a807979548e86e8b5096134ce",
+      "date": "2026-12-20",
       "published": "2026-10-21"
     },
     "guide:en:live-photo-to-gif-on-iphone": {
-      "hash": "f59198309ce273c78e756e703c51632432068232",
-      "date": "2026-12-16",
+      "hash": "03325367bc7aa3e16ed201bbfe425f2132ac793e",
+      "date": "2026-12-20",
       "published": "2026-10-21"
     },
     "guide:en:make-a-gif-from-a-video-on-iphone": {
-      "hash": "6fdfa5d2e41eb0bf7e4063eccf216e94d20e507f",
-      "date": "2026-12-16",
+      "hash": "1436e08e74c1d2255e686faf338224061812e450",
+      "date": "2026-12-20",
       "published": "2026-10-21"
     },
+    "guide:en:movie-clip-to-gif-on-iphone": {
+      "hash": "c6f9597389f83738f38b9b567d730bd84431c72d",
+      "date": "2026-12-20",
+      "published": "2026-12-20"
+    },
     "guide:en:reduce-gif-file-size-on-iphone": {
-      "hash": "9aa6c599538a8fae4191236520a6bb5d366cc3fc",
-      "date": "2026-12-16",
+      "hash": "e0ddb458340c34a425b348d5fa3ececc60d7f949",
+      "date": "2026-12-20",
       "published": "2026-10-21"
     },
     "guide:en:save-a-gif-on-iphone": {
-      "hash": "506601c5c05d271e80cbcf51cd260078af74a967",
-      "date": "2026-12-16",
+      "hash": "dfae10dbf45a853ba95101b99e0570ac27ebdb72",
+      "date": "2026-12-20",
       "published": "2026-10-21"
     },
     "guide:en:screen-recording-to-gif-on-iphone": {
-      "hash": "eb48f9d622a5b1e5a81190ae60782121049d647f",
-      "date": "2026-12-16",
+      "hash": "62749214b8337410dff4cef6ac1c2fd5da890efc",
+      "date": "2026-12-20",
       "published": "2026-10-21"
     },
     "guide:en:send-a-gif-on-telegram-from-iphone": {
-      "hash": "37b395530d2f4e9707d1996f79b648772aacd419",
-      "date": "2026-12-16",
+      "hash": "eb5503a056b5be85bbfcd6fa371a815990782bb3",
+      "date": "2026-12-20",
       "published": "2026-12-02"
     },
     "guide:en:send-a-video-as-a-gif-on-whatsapp": {
-      "hash": "ff359433261524611f3fc9da86420fd36a0008b5",
-      "date": "2026-12-16",
+      "hash": "1493150a48f2f977ac40e852ec91757ddb370b36",
+      "date": "2026-12-20",
       "published": "2026-10-21"
     },
     "guide:en:tiktok-video-to-gif-on-iphone": {
-      "hash": "428773cdcd8a9a0d96266d629b4bbd5f1a966a05",
-      "date": "2026-12-16",
+      "hash": "0a4ae2d31f8df461a159012fa3b00aa69247544a",
+      "date": "2026-12-20",
       "published": "2026-12-02"
     },
     "guide:en:video-to-gif-shortcut-not-working": {
-      "hash": "d7043a9ee4042956ddf6c2a4d15c093d6f0e787a",
-      "date": "2026-12-16",
+      "hash": "cb70a60a88fb023ea28d1486388a16d3548c1216",
+      "date": "2026-12-20",
       "published": "2026-10-21"
     },
     "guide:en:youtube-to-gif-on-iphone": {
-      "hash": "a02746c3453243d68b530007936ef0c7d31ef5fe",
-      "date": "2026-12-16",
+      "hash": "a00144185bf2d590cdcd9eae8fea73135019a854",
+      "date": "2026-12-20",
       "published": "2026-12-02"
     },
     "home:en": {
-      "hash": "d8b980e7069ecc3257a29946f5993c4ad5aac3b1",
-      "date": "2026-12-16",
+      "hash": "95eff5c15e459334c2216994cd8b273f4e00ec6c",
+      "date": "2026-12-20",
       "published": "2026-10-21"
     },
     "hub:en": {
-      "hash": "cf0e858e32131a0ef5051bb19852527a60ea4567",
-      "date": "2026-12-16",
+      "hash": "2ae4e3291f56c0c79ddf60e35f54ec4fca3f82fb",
+      "date": "2026-12-20",
       "published": "2026-10-21"
     }
   }
